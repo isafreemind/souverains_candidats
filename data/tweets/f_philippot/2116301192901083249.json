@@ -4,11 +4,11 @@
   "text": "TUSK IN JAIL !",
   "url": "https://x.com/f_philippot/status/2116301192901083249",
   "publishedAt": "2026-10-30T22:48:18.000Z",
-  "observedAt": "2026-11-28T15:42:20.193Z",
+  "observedAt": "2026-11-30T00:27:15.368Z",
   "firstSeenAt": "2026-10-31T12:45:15.142Z",
   "isQuote": false,
   "metrics": {
-    "views": 42558,
+    "views": 42560,
     "likes": 4514,
     "reposts": 407,
     "replies": 59,
@@ -592,6 +592,17 @@
       "observedAt": "2026-11-28T15:42:20.193Z",
       "metrics": {
         "views": 42558,
+        "likes": 4514,
+        "reposts": 407,
+        "replies": 59,
+        "quotes": 8,
+        "bookmarks": 24
+      }
+    },
+    {
+      "observedAt": "2026-11-30T00:27:15.368Z",
+      "metrics": {
+        "views": 42560,
         "likes": 4514,
         "reposts": 407,
         "replies": 59,

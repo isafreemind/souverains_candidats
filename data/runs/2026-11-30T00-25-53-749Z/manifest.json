@@ -1,0 +1,68 @@
+{
+  "observedAt": "2026-11-30T00:25:53.749Z",
+  "source": "https://api.fxtwitter.com",
+  "lookbackDays": 90,
+  "maxPages": 100,
+  "pageSize": 20,
+  "recoveries": [
+    {
+      "handle": "f_philippot",
+      "reason": "Timeline standard vide avant la limite temporelle ; reprise alternative au dernier curseur."
+    }
+  ],
+  "followers": [
+    {
+      "handle": "f_asselineau",
+      "followers": 386434,
+      "observedAt": "2026-11-30T00:25:54.162Z"
+    },
+    {
+      "handle": "f_philippot",
+      "followers": 523223,
+      "observedAt": "2026-11-30T00:26:47.940Z"
+    },
+    {
+      "handle": "dupontaignan",
+      "followers": 469547,
+      "observedAt": "2026-11-30T00:27:58.858Z"
+    }
+  ],
+  "coverage": [
+    {
+      "handle": "f_asselineau",
+      "observedAt": "2026-11-30T00:25:53.749Z",
+      "lookbackDays": 90,
+      "pages": 22,
+      "accepted": 343,
+      "excluded": 23,
+      "invalid": 0,
+      "reachedCutoff": true,
+      "exhausted": false,
+      "error": null
+    },
+    {
+      "handle": "f_philippot",
+      "observedAt": "2026-11-30T00:25:53.749Z",
+      "lookbackDays": 90,
+      "pages": 47,
+      "accepted": 825,
+      "excluded": 49,
+      "invalid": 0,
+      "reachedCutoff": true,
+      "exhausted": false,
+      "error": null
+    },
+    {
+      "handle": "dupontaignan",
+      "observedAt": "2026-11-30T00:25:53.749Z",
+      "lookbackDays": 90,
+      "pages": 38,
+      "accepted": 566,
+      "excluded": 141,
+      "invalid": 0,
+      "reachedCutoff": true,
+      "exhausted": false,
+      "error": null
+    }
+  ]
+}

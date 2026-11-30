@@ -4,11 +4,11 @@
   "text": "Cette eurocrapule de Tusk doit démissionner !",
   "url": "https://x.com/f_philippot/status/2116268981992440137",
   "publishedAt": "2026-10-30T20:40:18.000Z",
-  "observedAt": "2026-11-28T15:42:20.193Z",
+  "observedAt": "2026-11-30T00:27:15.368Z",
   "firstSeenAt": "2026-10-30T22:28:48.078Z",
   "isQuote": true,
   "metrics": {
-    "views": 29516,
+    "views": 29517,
     "likes": 3509,
     "reposts": 570,
     "replies": 67,
@@ -592,6 +592,17 @@
       "observedAt": "2026-11-28T15:42:20.193Z",
       "metrics": {
         "views": 29516,
+        "likes": 3509,
+        "reposts": 570,
+        "replies": 67,
+        "quotes": 4,
+        "bookmarks": 25
+      }
+    },
+    {
+      "observedAt": "2026-11-30T00:27:15.368Z",
+      "metrics": {
+        "views": 29517,
         "likes": 3509,
         "reposts": 570,
         "replies": 67,

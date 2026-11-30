@@ -4,16 +4,16 @@
   "text": "Le Parlement a été bafoué sur l’envoi de soldats français en Ukraine.\nLa guerre du Vietnam avait aussi commencé par l’envoi de formateurs sur place.\nMacron nous entraîne vers la guerre pour biaiser la présidentielle.",
   "url": "https://x.com/dupontaignan/status/2126231977825333473",
   "publishedAt": "2026-11-27T08:29:41.000Z",
-  "observedAt": "2026-11-28T15:42:45.725Z",
+  "observedAt": "2026-11-30T00:27:59.955Z",
   "firstSeenAt": "2026-11-28T01:31:36.648Z",
   "isQuote": false,
   "metrics": {
-    "views": 17350,
-    "likes": 2452,
-    "reposts": 948,
-    "replies": 105,
-    "quotes": 16,
-    "bookmarks": 39
+    "views": 22709,
+    "likes": 3297,
+    "reposts": 1326,
+    "replies": 140,
+    "quotes": 21,
+    "bookmarks": 58
   },
   "observations": [
     {
@@ -36,6 +36,17 @@
         "replies": 105,
         "quotes": 16,
         "bookmarks": 39
+      }
+    },
+    {
+      "observedAt": "2026-11-30T00:27:59.955Z",
+      "metrics": {
+        "views": 22709,
+        "likes": 3297,
+        "reposts": 1326,
+        "replies": 140,
+        "quotes": 21,
+        "bookmarks": 58
       }
     }
   ],

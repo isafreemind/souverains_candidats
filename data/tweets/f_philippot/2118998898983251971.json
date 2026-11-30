@@ -4,11 +4,11 @@
   "text": "Ah il veut s’auto-censurer alors ?…",
   "url": "https://x.com/f_philippot/status/2118998898983251971",
   "publishedAt": "2026-11-07T09:28:01.000Z",
-  "observedAt": "2026-11-28T15:41:52.800Z",
+  "observedAt": "2026-11-30T00:27:09.674Z",
   "firstSeenAt": "2026-11-07T13:15:36.352Z",
   "isQuote": true,
   "metrics": {
-    "views": 16727,
+    "views": 16733,
     "likes": 1429,
     "reposts": 316,
     "replies": 76,
@@ -438,6 +438,17 @@
       "observedAt": "2026-11-28T15:41:52.800Z",
       "metrics": {
         "views": 16727,
+        "likes": 1429,
+        "reposts": 316,
+        "replies": 76,
+        "quotes": 2,
+        "bookmarks": 12
+      }
+    },
+    {
+      "observedAt": "2026-11-30T00:27:09.674Z",
+      "metrics": {
+        "views": 16733,
         "likes": 1429,
         "reposts": 316,
         "replies": 76,

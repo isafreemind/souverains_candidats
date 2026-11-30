@@ -4,11 +4,11 @@
   "text": "Des millions de Français doivent choisir entre se chauffer et manger.\nEt pourtant, on gaspille des milliards d’euros à l’étranger.",
   "url": "https://x.com/dupontaignan/status/2118631315029500296",
   "publishedAt": "2026-11-06T09:07:22.000Z",
-  "observedAt": "2026-11-28T15:43:11.812Z",
+  "observedAt": "2026-11-30T00:28:19.673Z",
   "firstSeenAt": "2026-11-06T14:25:12.650Z",
   "isQuote": false,
   "metrics": {
-    "views": 13046,
+    "views": 13048,
     "likes": 375,
     "reposts": 124,
     "replies": 9,
@@ -460,6 +460,17 @@
       "observedAt": "2026-11-28T15:43:11.812Z",
       "metrics": {
         "views": 13046,
+        "likes": 375,
+        "reposts": 124,
+        "replies": 9,
+        "quotes": 2,
+        "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-11-30T00:28:19.673Z",
+      "metrics": {
+        "views": 13048,
         "likes": 375,
         "reposts": 124,
         "replies": 9,
