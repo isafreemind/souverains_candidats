@@ -4,11 +4,11 @@
   "text": "La nouvelle 2CV électrique de Citroën est prometteuse. Maintenant, battons-nous pour qu’elle soit produite en France, avec des emplois et du savoir-faire français !",
   "url": "https://x.com/dupontaignan/status/2110346802423546246",
   "publishedAt": "2026-10-14T12:27:40.000Z",
-  "observedAt": "2026-11-30T00:28:36.615Z",
+  "observedAt": "2026-11-30T19:34:24.356Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 23182,
+    "views": 23183,
     "likes": 266,
     "reposts": 54,
     "replies": 282,
@@ -933,6 +933,17 @@
       "observedAt": "2026-11-30T00:28:36.615Z",
       "metrics": {
         "views": 23182,
+        "likes": 266,
+        "reposts": 54,
+        "replies": 282,
+        "quotes": 20,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-11-30T19:34:24.356Z",
+      "metrics": {
+        "views": 23183,
         "likes": 266,
         "reposts": 54,
         "replies": 282,

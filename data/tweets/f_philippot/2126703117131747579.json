@@ -4,16 +4,16 @@
   "text": "Manifester et frapper des gens pour un banquet festif : il faut vraiment avoir le crâne rempli de flotte pour en arriver là ! 🤦🏻‍♂️",
   "url": "https://x.com/f_philippot/status/2126703117131747579",
   "publishedAt": "2026-11-28T15:41:50.000Z",
-  "observedAt": "2026-11-30T00:26:49.691Z",
+  "observedAt": "2026-11-30T19:30:13.741Z",
   "firstSeenAt": "2026-11-30T00:26:49.691Z",
   "isQuote": true,
   "metrics": {
-    "views": 24447,
-    "likes": 3301,
-    "reposts": 1064,
-    "replies": 127,
-    "quotes": 8,
-    "bookmarks": 39
+    "views": 25763,
+    "likes": 3481,
+    "reposts": 1120,
+    "replies": 128,
+    "quotes": 9,
+    "bookmarks": 40
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 127,
         "quotes": 8,
         "bookmarks": 39
+      }
+    },
+    {
+      "observedAt": "2026-11-30T19:30:13.741Z",
+      "metrics": {
+        "views": 25763,
+        "likes": 3481,
+        "reposts": 1120,
+        "replies": 128,
+        "quotes": 9,
+        "bookmarks": 40
       }
     }
   ],
