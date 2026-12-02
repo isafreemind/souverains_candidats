@@ -4,11 +4,11 @@
   "text": "📺 𝗡𝗼𝘂𝘃𝗲𝗹𝗹𝗲 𝘃𝗶𝗱𝗲𝗼 𝘀𝘂𝗿 𝗚𝗣𝗧𝗩\nJ'étais ce matin l'invité de Nicolas Stoquer dans sa matinale.",
   "url": "https://x.com/f_asselineau/status/2115433787261649277",
   "publishedAt": "2026-10-28T13:21:32.000Z",
-  "observedAt": "2026-11-30T19:28:25.355Z",
+  "observedAt": "2026-12-02T02:56:59.473Z",
   "firstSeenAt": "2026-10-28T22:41:01.281Z",
   "isQuote": true,
   "metrics": {
-    "views": 15508,
+    "views": 15509,
     "likes": 814,
     "reposts": 280,
     "replies": 11,
@@ -658,6 +658,17 @@
       "observedAt": "2026-11-30T19:28:25.355Z",
       "metrics": {
         "views": 15508,
+        "likes": 814,
+        "reposts": 280,
+        "replies": 11,
+        "quotes": 2,
+        "bookmarks": 14
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:56:59.473Z",
+      "metrics": {
+        "views": 15509,
         "likes": 814,
         "reposts": 280,
         "replies": 11,

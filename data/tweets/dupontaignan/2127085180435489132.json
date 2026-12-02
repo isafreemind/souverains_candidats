@@ -4,16 +4,16 @@
   "text": "Emmanuel Macron a bafoué le Parlement en envoyant des soldats français en Ukraine !\nCessons cette escalade folle. En sabotant la paix, les européens sabotent aussi leur industrie !",
   "url": "https://x.com/dupontaignan/status/2127085180435489132",
   "publishedAt": "2026-11-29T17:00:01.000Z",
-  "observedAt": "2026-11-30T19:32:43.252Z",
+  "observedAt": "2026-12-02T02:59:49.985Z",
   "firstSeenAt": "2026-11-30T00:27:59.955Z",
   "isQuote": false,
   "metrics": {
-    "views": 11681,
-    "likes": 1210,
-    "reposts": 466,
-    "replies": 50,
-    "quotes": 8,
-    "bookmarks": 10
+    "views": 12253,
+    "likes": 1272,
+    "reposts": 494,
+    "replies": 51,
+    "quotes": 9,
+    "bookmarks": 11
   },
   "observations": [
     {
@@ -36,6 +36,17 @@
         "replies": 50,
         "quotes": 8,
         "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:59:49.985Z",
+      "metrics": {
+        "views": 12253,
+        "likes": 1272,
+        "reposts": 494,
+        "replies": 51,
+        "quotes": 9,
+        "bookmarks": 11
       }
     }
   ],

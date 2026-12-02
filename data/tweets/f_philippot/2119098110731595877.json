@@ -4,12 +4,12 @@
   "text": "En plein coup d’État, un terrible attentat meurtrier en Pologne ! \n\nQue se passe-t-il donc ?!",
   "url": "https://x.com/f_philippot/status/2119098110731595877",
   "publishedAt": "2026-11-07T16:02:15.000Z",
-  "observedAt": "2026-11-30T19:32:18.105Z",
+  "observedAt": "2026-12-02T02:58:09.348Z",
   "firstSeenAt": "2026-11-07T21:59:12.282Z",
   "isQuote": true,
   "metrics": {
     "views": 28799,
-    "likes": 1051,
+    "likes": 1049,
     "reposts": 323,
     "replies": 83,
     "quotes": 5,
@@ -450,6 +450,17 @@
       "metrics": {
         "views": 28799,
         "likes": 1051,
+        "reposts": 323,
+        "replies": 83,
+        "quotes": 5,
+        "bookmarks": 28
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:58:09.348Z",
+      "metrics": {
+        "views": 28799,
+        "likes": 1049,
         "reposts": 323,
         "replies": 83,
         "quotes": 5,

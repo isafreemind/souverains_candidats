@@ -4,13 +4,13 @@
   "text": ".@anatolium et @dupontaignan à Arras !\nRavi de vous accueillir aux Assises dans l’excellente émission de \n@EricMorillot",
   "url": "https://x.com/f_philippot/status/2098763080893137099",
   "publishedAt": "2026-09-12T13:18:06.000Z",
-  "observedAt": "2026-11-30T00:27:47.780Z",
+  "observedAt": "2026-12-02T02:59:31.421Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 19222,
-    "likes": 1111,
-    "reposts": 256,
+    "views": 19223,
+    "likes": 1110,
+    "reposts": 255,
     "replies": 39,
     "quotes": 4,
     "bookmarks": 12
@@ -869,6 +869,17 @@
         "views": 19222,
         "likes": 1111,
         "reposts": 256,
+        "replies": 39,
+        "quotes": 4,
+        "bookmarks": 12
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:59:31.421Z",
+      "metrics": {
+        "views": 19223,
+        "likes": 1110,
+        "reposts": 255,
         "replies": 39,
         "quotes": 4,
         "bookmarks": 12

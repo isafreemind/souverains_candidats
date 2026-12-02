@@ -4,15 +4,15 @@
   "text": "À 19h ce vendredi 27/11 Grand direct YouTube : toute l’actualité et vos questions sur ma chaîne ! 🇫🇷",
   "url": "https://x.com/f_philippot/status/2126356000550887594",
   "publishedAt": "2026-11-27T16:42:30.000Z",
-  "observedAt": "2026-11-30T19:30:21.065Z",
+  "observedAt": "2026-12-02T02:57:45.371Z",
   "firstSeenAt": "2026-11-28T01:30:21.663Z",
   "isQuote": false,
   "metrics": {
-    "views": 7306,
+    "views": 7433,
     "likes": 126,
     "reposts": 49,
     "replies": 10,
-    "quotes": 2,
+    "quotes": 1,
     "bookmarks": 4
   },
   "observations": [
@@ -57,6 +57,17 @@
         "reposts": 49,
         "replies": 10,
         "quotes": 2,
+        "bookmarks": 4
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:57:45.371Z",
+      "metrics": {
+        "views": 7433,
+        "likes": 126,
+        "reposts": 49,
+        "replies": 10,
+        "quotes": 1,
         "bookmarks": 4
       }
     }

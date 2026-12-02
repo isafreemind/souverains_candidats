@@ -4,13 +4,13 @@
   "text": "Faillite de l’État en direct ! 🤦🏻‍♂️",
   "url": "https://x.com/f_philippot/status/2113199693362802994",
   "publishedAt": "2026-10-22T09:24:02.000Z",
-  "observedAt": "2026-11-30T00:27:19.851Z",
+  "observedAt": "2026-12-02T02:58:26.042Z",
   "firstSeenAt": "2026-10-22T12:03:49.844Z",
   "isQuote": true,
   "metrics": {
-    "views": 17081,
-    "likes": 1670,
-    "reposts": 570,
+    "views": 17084,
+    "likes": 1669,
+    "reposts": 569,
     "replies": 95,
     "quotes": 9,
     "bookmarks": 26
@@ -781,6 +781,17 @@
         "views": 17081,
         "likes": 1670,
         "reposts": 570,
+        "replies": 95,
+        "quotes": 9,
+        "bookmarks": 26
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:58:26.042Z",
+      "metrics": {
+        "views": 17084,
+        "likes": 1669,
+        "reposts": 569,
         "replies": 95,
         "quotes": 9,
         "bookmarks": 26

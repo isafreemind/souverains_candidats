@@ -4,12 +4,12 @@
   "text": "Tous les autres médias devraient instantanément partir suite à un comportement pareil.\n\nDans un monde normal et civilisé ça se passe ainsi.",
   "url": "https://x.com/f_philippot/status/2119832504823652651",
   "publishedAt": "2026-11-09T16:40:28.000Z",
-  "observedAt": "2026-11-30T19:32:06.390Z",
+  "observedAt": "2026-12-02T02:58:07.821Z",
   "firstSeenAt": "2026-11-10T01:37:59.678Z",
   "isQuote": true,
   "metrics": {
-    "views": 27445,
-    "likes": 2845,
+    "views": 27447,
+    "likes": 2843,
     "reposts": 754,
     "replies": 125,
     "quotes": 16,
@@ -406,6 +406,17 @@
       "metrics": {
         "views": 27445,
         "likes": 2845,
+        "reposts": 754,
+        "replies": 125,
+        "quotes": 16,
+        "bookmarks": 37
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:58:07.821Z",
+      "metrics": {
+        "views": 27447,
+        "likes": 2843,
         "reposts": 754,
         "replies": 125,
         "quotes": 16,

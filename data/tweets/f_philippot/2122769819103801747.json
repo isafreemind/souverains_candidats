@@ -4,16 +4,16 @@
   "text": "Il se passe quelque chose…",
   "url": "https://x.com/f_philippot/status/2122769819103801747",
   "publishedAt": "2026-11-17T19:12:18.000Z",
-  "observedAt": "2026-11-30T19:31:28.033Z",
+  "observedAt": "2026-12-02T02:57:57.290Z",
   "firstSeenAt": "2026-11-18T01:01:57.278Z",
   "isQuote": true,
   "metrics": {
-    "views": 68572,
-    "likes": 777,
-    "reposts": 248,
+    "views": 68592,
+    "likes": 775,
+    "reposts": 247,
     "replies": 70,
     "quotes": 9,
-    "bookmarks": 36
+    "bookmarks": 35
   },
   "observations": [
     {
@@ -234,6 +234,17 @@
         "replies": 70,
         "quotes": 9,
         "bookmarks": 36
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:57:57.290Z",
+      "metrics": {
+        "views": 68592,
+        "likes": 775,
+        "reposts": 247,
+        "replies": 70,
+        "quotes": 9,
+        "bookmarks": 35
       }
     }
   ],

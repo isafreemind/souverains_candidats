@@ -4,12 +4,12 @@
   "text": "Je serai en direct à 9h30 sur CNews ce mardi 10/11",
   "url": "https://x.com/f_philippot/status/2119857356846846023",
   "publishedAt": "2026-11-09T18:19:13.000Z",
-  "observedAt": "2026-11-30T19:32:06.390Z",
+  "observedAt": "2026-12-02T02:58:07.821Z",
   "firstSeenAt": "2026-11-10T01:37:59.678Z",
   "isQuote": false,
   "metrics": {
-    "views": 9396,
-    "likes": 262,
+    "views": 9397,
+    "likes": 261,
     "reposts": 86,
     "replies": 15,
     "quotes": 2,
@@ -406,6 +406,17 @@
       "metrics": {
         "views": 9396,
         "likes": 262,
+        "reposts": 86,
+        "replies": 15,
+        "quotes": 2,
+        "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:58:07.821Z",
+      "metrics": {
+        "views": 9397,
+        "likes": 261,
         "reposts": 86,
         "replies": 15,
         "quotes": 2,

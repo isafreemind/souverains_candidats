@@ -4,12 +4,12 @@
   "text": "ZÉRO IMPUNITÉ !!!",
   "url": "https://x.com/dupontaignan/status/2111407463530377435",
   "publishedAt": "2026-10-17T10:42:22.000Z",
-  "observedAt": "2026-11-30T19:34:17.118Z",
+  "observedAt": "2026-12-02T03:01:00.874Z",
   "firstSeenAt": "2026-10-17T20:43:42.925Z",
   "isQuote": true,
   "metrics": {
     "views": 9859,
-    "likes": 398,
+    "likes": 397,
     "reposts": 131,
     "replies": 36,
     "quotes": 1,
@@ -901,6 +901,17 @@
       "metrics": {
         "views": 9859,
         "likes": 398,
+        "reposts": 131,
+        "replies": 36,
+        "quotes": 1,
+        "bookmarks": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02T03:01:00.874Z",
+      "metrics": {
+        "views": 9859,
+        "likes": 397,
         "reposts": 131,
         "replies": 36,
         "quotes": 1,

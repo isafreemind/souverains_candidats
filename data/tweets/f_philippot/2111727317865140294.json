@@ -4,11 +4,11 @@
   "text": "La France sous « démolition contrôlée …Bien vu !\n\nVirons les démolisseurs !",
   "url": "https://x.com/f_philippot/status/2111727317865140294",
   "publishedAt": "2026-10-18T07:53:21.000Z",
-  "observedAt": "2026-11-30T00:27:23.210Z",
+  "observedAt": "2026-12-02T02:58:36.323Z",
   "firstSeenAt": "2026-10-18T11:19:10.838Z",
   "isQuote": true,
   "metrics": {
-    "views": 19058,
+    "views": 19059,
     "likes": 1580,
     "reposts": 355,
     "replies": 30,
@@ -867,6 +867,17 @@
       "observedAt": "2026-11-30T00:27:23.210Z",
       "metrics": {
         "views": 19058,
+        "likes": 1580,
+        "reposts": 355,
+        "replies": 30,
+        "quotes": 3,
+        "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:58:36.323Z",
+      "metrics": {
+        "views": 19059,
         "likes": 1580,
         "reposts": 355,
         "replies": 30,

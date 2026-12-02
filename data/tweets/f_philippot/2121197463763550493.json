@@ -4,11 +4,11 @@
   "text": "Après Macron, c’est au tour de BHL de soutenir la candidature de Teddy Riner !…",
   "url": "https://x.com/f_philippot/status/2121197463763550493",
   "publishedAt": "2026-11-13T11:04:19.000Z",
-  "observedAt": "2026-11-30T19:31:54.613Z",
+  "observedAt": "2026-12-02T02:58:06.583Z",
   "firstSeenAt": "2026-11-13T14:42:49.726Z",
   "isQuote": true,
   "metrics": {
-    "views": 15514,
+    "views": 15515,
     "likes": 575,
     "reposts": 134,
     "replies": 61,
@@ -328,6 +328,17 @@
       "observedAt": "2026-11-30T19:31:54.613Z",
       "metrics": {
         "views": 15514,
+        "likes": 575,
+        "reposts": 134,
+        "replies": 61,
+        "quotes": 2,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-02T02:58:06.583Z",
+      "metrics": {
+        "views": 15515,
         "likes": 575,
         "reposts": 134,
         "replies": 61,
