@@ -4,11 +4,11 @@
   "text": "Demain, je serai au Sommet de l’Élevage à Cournon-d’Auvergne pour rencontrer et soutenir nos éleveurs ! 🐄",
   "url": "https://x.com/dupontaignan/status/2107540466421899555",
   "publishedAt": "2026-10-06T18:36:18.000Z",
-  "observedAt": "2026-12-02T03:01:18.021Z",
+  "observedAt": "2026-12-03T07:49:35.981Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 5078,
+    "views": 5079,
     "likes": 57,
     "reposts": 20,
     "replies": 7,
@@ -944,6 +944,17 @@
       "observedAt": "2026-12-02T03:01:18.021Z",
       "metrics": {
         "views": 5078,
+        "likes": 57,
+        "reposts": 20,
+        "replies": 7,
+        "quotes": 2,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:49:35.981Z",
+      "metrics": {
+        "views": 5079,
         "likes": 57,
         "reposts": 20,
         "replies": 7,

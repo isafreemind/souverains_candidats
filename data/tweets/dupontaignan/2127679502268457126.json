@@ -4,16 +4,16 @@
   "text": "En 2027, je propose au peuple français de reprendre le volant à Madame Von der Leyen !",
   "url": "https://x.com/dupontaignan/status/2127679502268457126",
   "publishedAt": "2026-12-01T08:21:38.000Z",
-  "observedAt": "2026-12-02T02:59:48.620Z",
+  "observedAt": "2026-12-03T07:48:22.811Z",
   "firstSeenAt": "2026-12-02T02:59:48.620Z",
   "isQuote": false,
   "metrics": {
-    "views": 9232,
-    "likes": 810,
-    "reposts": 217,
-    "replies": 31,
-    "quotes": 7,
-    "bookmarks": 5
+    "views": 10624,
+    "likes": 939,
+    "reposts": 251,
+    "replies": 41,
+    "quotes": 8,
+    "bookmarks": 7
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 31,
         "quotes": 7,
         "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:48:22.811Z",
+      "metrics": {
+        "views": 10624,
+        "likes": 939,
+        "reposts": 251,
+        "replies": 41,
+        "quotes": 8,
+        "bookmarks": 7
       }
     }
   ],

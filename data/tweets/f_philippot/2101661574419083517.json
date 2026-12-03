@@ -4,13 +4,13 @@
   "text": "Zelensky crée un immense chaos.\nIl balance dans son tweet les pays européens qui lui ont fourni les armes utilisées.\nIl vient d’essayer de déclencher la guerre totale.\nMondiale.\n\nRéveillons-nous très vite.\nSortons de l’UE, choisissons tant qu’il en est encore temps la PAIX.",
   "url": "https://x.com/f_philippot/status/2101661574419083517",
   "publishedAt": "2026-09-20T13:15:40.000Z",
-  "observedAt": "2026-12-02T02:59:18.576Z",
+  "observedAt": "2026-12-03T07:48:06.224Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 454099,
+    "views": 454101,
     "likes": 7630,
-    "reposts": 2446,
+    "reposts": 2447,
     "replies": 446,
     "quotes": 54,
     "bookmarks": 339
@@ -935,6 +935,17 @@
         "views": 454099,
         "likes": 7630,
         "reposts": 2446,
+        "replies": 446,
+        "quotes": 54,
+        "bookmarks": 339
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:48:06.224Z",
+      "metrics": {
+        "views": 454101,
+        "likes": 7630,
+        "reposts": 2447,
         "replies": 446,
         "quotes": 54,
         "bookmarks": 339

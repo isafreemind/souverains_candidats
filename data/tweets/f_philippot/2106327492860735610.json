@@ -4,12 +4,12 @@
   "text": "Le Macronistan cherche évidemment le CHAOS !",
   "url": "https://x.com/f_philippot/status/2106327492860735610",
   "publishedAt": "2026-10-03T10:16:22.000Z",
-  "observedAt": "2026-12-02T02:59:03.201Z",
+  "observedAt": "2026-12-03T07:47:52.304Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
     "views": 22852,
-    "likes": 1539,
+    "likes": 1538,
     "reposts": 517,
     "replies": 45,
     "quotes": 3,
@@ -934,6 +934,17 @@
       "metrics": {
         "views": 22852,
         "likes": 1539,
+        "reposts": 517,
+        "replies": 45,
+        "quotes": 3,
+        "bookmarks": 27
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:47:52.304Z",
+      "metrics": {
+        "views": 22852,
+        "likes": 1538,
         "reposts": 517,
         "replies": 45,
         "quotes": 3,

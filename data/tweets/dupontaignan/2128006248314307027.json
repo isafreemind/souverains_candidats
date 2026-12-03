@@ -1,0 +1,37 @@
+{
+  "id": "2128006248314307027",
+  "handle": "dupontaignan",
+  "text": "Je ne participerai jamais à ce dîner de cons, avec les responsables du chaos actuel.",
+  "url": "https://x.com/dupontaignan/status/2128006248314307027",
+  "publishedAt": "2026-12-02T06:00:00.000Z",
+  "observedAt": "2026-12-03T07:48:22.811Z",
+  "firstSeenAt": "2026-12-03T07:48:22.811Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 12455,
+    "likes": 873,
+    "reposts": 222,
+    "replies": 33,
+    "quotes": 5,
+    "bookmarks": 16
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-03T07:48:22.811Z",
+      "metrics": {
+        "views": 12455,
+        "likes": 873,
+        "reposts": 222,
+        "replies": 33,
+        "quotes": 5,
+        "bookmarks": 16
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-03T07:48:22.811Z",
+      "text": "Je ne participerai jamais à ce dîner de cons, avec les responsables du chaos actuel."
+    }
+  ]
+}

@@ -4,16 +4,16 @@
   "text": "Et dire que ces neuneus tyrannoïdes sont chargés de voter les lois : ça fait peur !",
   "url": "https://x.com/f_philippot/status/2127723015056039983",
   "publishedAt": "2026-12-01T11:14:32.000Z",
-  "observedAt": "2026-12-02T02:57:30.830Z",
+  "observedAt": "2026-12-03T07:45:52.622Z",
   "firstSeenAt": "2026-12-02T02:57:30.830Z",
   "isQuote": true,
   "metrics": {
-    "views": 8736,
-    "likes": 579,
-    "reposts": 164,
-    "replies": 22,
-    "quotes": 2,
-    "bookmarks": 5
+    "views": 10988,
+    "likes": 771,
+    "reposts": 220,
+    "replies": 29,
+    "quotes": 3,
+    "bookmarks": 6
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 22,
         "quotes": 2,
         "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:45:52.622Z",
+      "metrics": {
+        "views": 10988,
+        "likes": 771,
+        "reposts": 220,
+        "replies": 29,
+        "quotes": 3,
+        "bookmarks": 6
       }
     }
   ],

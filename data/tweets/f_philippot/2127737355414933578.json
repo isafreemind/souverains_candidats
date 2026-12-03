@@ -4,16 +4,16 @@
   "text": "Avec Me Protat l’avocate de Kyria \n\nSituation lunaire !",
   "url": "https://x.com/f_philippot/status/2127737355414933578",
   "publishedAt": "2026-12-01T12:11:31.000Z",
-  "observedAt": "2026-12-02T02:57:30.830Z",
+  "observedAt": "2026-12-03T07:45:52.622Z",
   "firstSeenAt": "2026-12-02T02:57:30.830Z",
   "isQuote": false,
   "metrics": {
-    "views": 28238,
-    "likes": 1901,
-    "reposts": 906,
-    "replies": 78,
-    "quotes": 24,
-    "bookmarks": 65
+    "views": 33656,
+    "likes": 2277,
+    "reposts": 1041,
+    "replies": 87,
+    "quotes": 29,
+    "bookmarks": 75
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 78,
         "quotes": 24,
         "bookmarks": 65
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:45:52.622Z",
+      "metrics": {
+        "views": 33656,
+        "likes": 2277,
+        "reposts": 1041,
+        "replies": 87,
+        "quotes": 29,
+        "bookmarks": 75
       }
     }
   ],

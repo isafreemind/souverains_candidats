@@ -4,16 +4,16 @@
   "text": "Il jouit de mettre IMMÉDIATEMENT de l’huile sur le feu : il veut le chaos maximal c’est tellement évident ! \n\nDESTITUEZ-LE !",
   "url": "https://x.com/f_philippot/status/2113681440672203105",
   "publishedAt": "2026-10-23T17:18:20.000Z",
-  "observedAt": "2026-12-02T02:58:26.042Z",
+  "observedAt": "2026-12-03T07:46:53.310Z",
   "firstSeenAt": "2026-10-23T21:31:02.948Z",
   "isQuote": true,
   "metrics": {
-    "views": 64533,
-    "likes": 5479,
+    "views": 64534,
+    "likes": 5477,
     "reposts": 1385,
     "replies": 190,
     "quotes": 26,
-    "bookmarks": 71
+    "bookmarks": 72
   },
   "observations": [
     {
@@ -762,6 +762,17 @@
         "replies": 190,
         "quotes": 26,
         "bookmarks": 71
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:46:53.310Z",
+      "metrics": {
+        "views": 64534,
+        "likes": 5477,
+        "reposts": 1385,
+        "replies": 190,
+        "quotes": 26,
+        "bookmarks": 72
       }
     }
   ],

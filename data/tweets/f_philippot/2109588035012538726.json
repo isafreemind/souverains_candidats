@@ -4,11 +4,11 @@
   "text": "Allez il est temps de remettre ça pour lui répondre !…\nStop à la manipulation par la peur !",
   "url": "https://x.com/f_philippot/status/2109588035012538726",
   "publishedAt": "2026-10-12T10:12:36.000Z",
-  "observedAt": "2026-12-02T02:58:45.142Z",
+  "observedAt": "2026-12-03T07:47:34.972Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 13701,
+    "views": 13704,
     "likes": 935,
     "reposts": 286,
     "replies": 89,
@@ -933,6 +933,17 @@
       "observedAt": "2026-12-02T02:58:45.142Z",
       "metrics": {
         "views": 13701,
+        "likes": 935,
+        "reposts": 286,
+        "replies": 89,
+        "quotes": 8,
+        "bookmarks": 7
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:47:34.972Z",
+      "metrics": {
+        "views": 13704,
         "likes": 935,
         "reposts": 286,
         "replies": 89,

@@ -4,16 +4,16 @@
   "text": "Les Américains nous vendent du gaz à 4 fois le prix du gaz russe.\nEn sabotant la paix, les dirigeants européens ont aussi saboté l’industrie du continent.",
   "url": "https://x.com/dupontaignan/status/2126067305495064905",
   "publishedAt": "2026-11-26T21:35:20.000Z",
-  "observedAt": "2026-12-02T02:59:56.158Z",
+  "observedAt": "2026-12-03T07:48:27.194Z",
   "firstSeenAt": "2026-11-27T01:49:18.180Z",
   "isQuote": false,
   "metrics": {
-    "views": 18786,
+    "views": 18817,
     "likes": 1893,
     "reposts": 648,
     "replies": 25,
     "quotes": 11,
-    "bookmarks": 29
+    "bookmarks": 28
   },
   "observations": [
     {
@@ -80,6 +80,17 @@
         "replies": 25,
         "quotes": 11,
         "bookmarks": 29
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:48:27.194Z",
+      "metrics": {
+        "views": 18817,
+        "likes": 1893,
+        "reposts": 648,
+        "replies": 25,
+        "quotes": 11,
+        "bookmarks": 28
       }
     }
   ],

@@ -4,12 +4,12 @@
   "text": "Bonne fête de la Toussaint à tous !",
   "url": "https://x.com/f_philippot/status/2116816491798483051",
   "publishedAt": "2026-11-01T08:55:54.000Z",
-  "observedAt": "2026-12-02T02:58:20.705Z",
+  "observedAt": "2026-12-03T07:46:37.122Z",
   "firstSeenAt": "2026-11-01T13:35:21.431Z",
   "isQuote": false,
   "metrics": {
     "views": 15635,
-    "likes": 1490,
+    "likes": 1491,
     "reposts": 237,
     "replies": 44,
     "quotes": 4,
@@ -593,6 +593,17 @@
       "metrics": {
         "views": 15635,
         "likes": 1490,
+        "reposts": 237,
+        "replies": 44,
+        "quotes": 4,
+        "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:46:37.122Z",
+      "metrics": {
+        "views": 15635,
+        "likes": 1491,
         "reposts": 237,
         "replies": 44,
         "quotes": 4,

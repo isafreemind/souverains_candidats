@@ -4,12 +4,12 @@
   "text": "Merz veut suicider l’Union européenne. LIBÉRONS NOUS !",
   "url": "https://x.com/dupontaignan/status/2119902535746289673",
   "publishedAt": "2026-11-09T21:18:45.000Z",
-  "observedAt": "2026-12-02T03:00:16.309Z",
+  "observedAt": "2026-12-03T07:48:42.284Z",
   "firstSeenAt": "2026-11-10T01:38:49.079Z",
   "isQuote": true,
   "metrics": {
     "views": 12744,
-    "likes": 408,
+    "likes": 409,
     "reposts": 98,
     "replies": 22,
     "quotes": 0,
@@ -417,6 +417,17 @@
       "metrics": {
         "views": 12744,
         "likes": 408,
+        "reposts": 98,
+        "replies": 22,
+        "quotes": 0,
+        "bookmarks": 6
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:48:42.284Z",
+      "metrics": {
+        "views": 12744,
+        "likes": 409,
         "reposts": 98,
         "replies": 22,
         "quotes": 0,

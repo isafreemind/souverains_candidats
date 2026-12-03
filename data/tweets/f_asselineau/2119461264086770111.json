@@ -4,11 +4,11 @@
   "text": "𝗔𝗨𝗧𝗢𝗖𝗢𝗟𝗟𝗔𝗡𝗧 𝗩𝗨 𝗦𝗨𝗥 𝗨𝗡 𝗠𝗨𝗥 𝗣𝗔𝗥𝗜𝗦𝗜𝗘𝗡\nSans commentaire.",
   "url": "https://x.com/f_asselineau/status/2119461264086770111",
   "publishedAt": "2026-11-08T16:05:17.000Z",
-  "observedAt": "2026-12-02T02:56:41.955Z",
+  "observedAt": "2026-12-03T07:44:29.841Z",
   "firstSeenAt": "2026-11-08T22:14:42.181Z",
   "isQuote": false,
   "metrics": {
-    "views": 27786,
+    "views": 27788,
     "likes": 2683,
     "reposts": 791,
     "replies": 39,
@@ -438,6 +438,17 @@
       "observedAt": "2026-12-02T02:56:41.955Z",
       "metrics": {
         "views": 27786,
+        "likes": 2683,
+        "reposts": 791,
+        "replies": 39,
+        "quotes": 13,
+        "bookmarks": 37
+      }
+    },
+    {
+      "observedAt": "2026-12-03T07:44:29.841Z",
+      "metrics": {
+        "views": 27788,
         "likes": 2683,
         "reposts": 791,
         "replies": 39,
