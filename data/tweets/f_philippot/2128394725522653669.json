@@ -4,16 +4,16 @@
   "text": "Et voilà ! La facturation électronique piratée, avec vol massif de données !\n\nPas faute d’avoir alerté.\nVoyez ça c’est massif ⤵️\n\nCette cochonnerie imposée par le pouvoir macroniste et Bruxelles doit être abrogée !",
   "url": "https://x.com/f_philippot/status/2128394725522653669",
   "publishedAt": "2026-12-03T07:43:40.000Z",
-  "observedAt": "2026-12-03T07:45:52.622Z",
+  "observedAt": "2026-12-05T01:04:58.854Z",
   "firstSeenAt": "2026-12-03T07:45:52.622Z",
   "isQuote": true,
   "metrics": {
-    "views": 1105,
-    "likes": 5,
-    "reposts": 2,
-    "replies": 1,
-    "quotes": 0,
-    "bookmarks": 0
+    "views": 33670,
+    "likes": 2342,
+    "reposts": 1236,
+    "replies": 48,
+    "quotes": 11,
+    "bookmarks": 85
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 1,
         "quotes": 0,
         "bookmarks": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:04:58.854Z",
+      "metrics": {
+        "views": 33670,
+        "likes": 2342,
+        "reposts": 1236,
+        "replies": 48,
+        "quotes": 11,
+        "bookmarks": 85
       }
     }
   ],

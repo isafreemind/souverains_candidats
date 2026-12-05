@@ -4,11 +4,11 @@
   "text": "Les européistes de Tusk tentent un coup d’État contre le président polonais patriote",
   "url": "https://x.com/f_philippot/status/2116259745980162543",
   "publishedAt": "2026-10-30T20:03:36.000Z",
-  "observedAt": "2026-12-03T07:46:40.810Z",
+  "observedAt": "2026-12-05T01:05:47.333Z",
   "firstSeenAt": "2026-10-30T22:28:48.078Z",
   "isQuote": true,
   "metrics": {
-    "views": 24818,
+    "views": 24819,
     "likes": 2116,
     "reposts": 858,
     "replies": 94,
@@ -625,6 +625,17 @@
       "observedAt": "2026-12-03T07:46:40.810Z",
       "metrics": {
         "views": 24818,
+        "likes": 2116,
+        "reposts": 858,
+        "replies": 94,
+        "quotes": 9,
+        "bookmarks": 34
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:05:47.333Z",
+      "metrics": {
+        "views": 24819,
         "likes": 2116,
         "reposts": 858,
         "replies": 94,

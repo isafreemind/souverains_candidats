@@ -4,7 +4,7 @@
   "text": "Tusk en prison !\n\nPOLEXIT\nFREXIT",
   "url": "https://x.com/f_philippot/status/2116614104253395124",
   "publishedAt": "2026-10-31T19:31:41.000Z",
-  "observedAt": "2026-12-03T07:46:37.122Z",
+  "observedAt": "2026-12-05T01:05:47.333Z",
   "firstSeenAt": "2026-10-31T21:43:16.070Z",
   "isQuote": true,
   "metrics": {
@@ -612,6 +612,17 @@
     },
     {
       "observedAt": "2026-12-03T07:46:37.122Z",
+      "metrics": {
+        "views": 30898,
+        "likes": 2724,
+        "reposts": 558,
+        "replies": 65,
+        "quotes": 7,
+        "bookmarks": 21
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:05:47.333Z",
       "metrics": {
         "views": 30898,
         "likes": 2724,

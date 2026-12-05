@@ -4,16 +4,16 @@
   "text": "Ça commence bien pour la nouvelle injection ARN messager grippe de Moderna : lisez ça ! 🤦🏻‍♂️\n⤵️\n\nIl faut interdire ces cochonneries !",
   "url": "https://x.com/f_philippot/status/2128183041764082110",
   "publishedAt": "2026-12-02T17:42:31.000Z",
-  "observedAt": "2026-12-03T07:45:52.622Z",
+  "observedAt": "2026-12-05T01:04:58.854Z",
   "firstSeenAt": "2026-12-03T07:45:52.622Z",
   "isQuote": true,
   "metrics": {
-    "views": 11794,
-    "likes": 687,
-    "reposts": 327,
-    "replies": 23,
-    "quotes": 3,
-    "bookmarks": 23
+    "views": 19421,
+    "likes": 1069,
+    "reposts": 507,
+    "replies": 32,
+    "quotes": 4,
+    "bookmarks": 35
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 23,
         "quotes": 3,
         "bookmarks": 23
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:04:58.854Z",
+      "metrics": {
+        "views": 19421,
+        "likes": 1069,
+        "reposts": 507,
+        "replies": 32,
+        "quotes": 4,
+        "bookmarks": 35
       }
     }
   ],

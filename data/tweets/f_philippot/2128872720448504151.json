@@ -1,0 +1,37 @@
+{
+  "id": "2128872720448504151",
+  "handle": "f_philippot",
+  "text": "À 19h ce vendredi 4/12 Grand Direct d’actualité sur ma chaîne YouTube ! 🇫🇷",
+  "url": "https://x.com/f_philippot/status/2128872720448504151",
+  "publishedAt": "2026-12-04T15:23:03.000Z",
+  "observedAt": "2026-12-05T01:04:58.854Z",
+  "firstSeenAt": "2026-12-05T01:04:58.854Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 5434,
+    "likes": 90,
+    "reposts": 37,
+    "replies": 5,
+    "quotes": 2,
+    "bookmarks": 1
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-05T01:04:58.854Z",
+      "metrics": {
+        "views": 5434,
+        "likes": 90,
+        "reposts": 37,
+        "replies": 5,
+        "quotes": 2,
+        "bookmarks": 1
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-05T01:04:58.854Z",
+      "text": "À 19h ce vendredi 4/12 Grand Direct d’actualité sur ma chaîne YouTube ! 🇫🇷"
+    }
+  ]
+}

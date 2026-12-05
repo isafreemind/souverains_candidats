@@ -4,16 +4,16 @@
   "text": "Les candidats font des promesses inapplicables, car c’est Madame Von der Leyen qui a le contrôle de la voiture France !\nJe suis candidat pour reprendre le volant !",
   "url": "https://x.com/dupontaignan/status/2128383742704025816",
   "publishedAt": "2026-12-03T07:00:02.000Z",
-  "observedAt": "2026-12-03T07:48:22.811Z",
+  "observedAt": "2026-12-05T01:07:26.192Z",
   "firstSeenAt": "2026-12-03T07:48:22.811Z",
   "isQuote": false,
   "metrics": {
-    "views": 1316,
-    "likes": 66,
-    "reposts": 19,
-    "replies": 2,
-    "quotes": 0,
-    "bookmarks": 0
+    "views": 6717,
+    "likes": 661,
+    "reposts": 217,
+    "replies": 38,
+    "quotes": 4,
+    "bookmarks": 6
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 2,
         "quotes": 0,
         "bookmarks": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:07:26.192Z",
+      "metrics": {
+        "views": 6717,
+        "likes": 661,
+        "reposts": 217,
+        "replies": 38,
+        "quotes": 4,
+        "bookmarks": 6
       }
     }
   ],

@@ -4,11 +4,11 @@
   "text": "On ruine le pays en dilapidant des dizaines de milliards à l’étranger, pendant que l’on fait subir toujours plus d’économies aux Français !",
   "url": "https://x.com/dupontaignan/status/2126226326952595741",
   "publishedAt": "2026-11-27T08:07:14.000Z",
-  "observedAt": "2026-12-03T07:48:26.098Z",
+  "observedAt": "2026-12-05T01:07:37.195Z",
   "firstSeenAt": "2026-11-28T01:31:36.648Z",
   "isQuote": false,
   "metrics": {
-    "views": 5119,
+    "views": 5129,
     "likes": 330,
     "reposts": 122,
     "replies": 13,
@@ -75,6 +75,17 @@
       "observedAt": "2026-12-03T07:48:26.098Z",
       "metrics": {
         "views": 5119,
+        "likes": 330,
+        "reposts": 122,
+        "replies": 13,
+        "quotes": 3,
+        "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:07:37.195Z",
+      "metrics": {
+        "views": 5129,
         "likes": 330,
         "reposts": 122,
         "replies": 13,

@@ -4,16 +4,16 @@
   "text": "Emmanuel Macron n’exclut pas de se présenter en 2032…\n\nCe niveau de déni et de mégalomanie est hallucinant.\nPense-t-il seulement que les Français auront la mémoire aussi courte ?",
   "url": "https://x.com/dupontaignan/status/2128076448401428543",
   "publishedAt": "2026-12-02T10:38:57.000Z",
-  "observedAt": "2026-12-03T07:48:22.811Z",
+  "observedAt": "2026-12-05T01:07:27.468Z",
   "firstSeenAt": "2026-12-03T07:48:22.811Z",
   "isQuote": false,
   "metrics": {
-    "views": 11628,
-    "likes": 801,
-    "reposts": 173,
-    "replies": 143,
-    "quotes": 6,
-    "bookmarks": 3
+    "views": 13060,
+    "likes": 930,
+    "reposts": 195,
+    "replies": 156,
+    "quotes": 8,
+    "bookmarks": 4
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 143,
         "quotes": 6,
         "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:07:27.468Z",
+      "metrics": {
+        "views": 13060,
+        "likes": 930,
+        "reposts": 195,
+        "replies": 156,
+        "quotes": 8,
+        "bookmarks": 4
       }
     }
   ],

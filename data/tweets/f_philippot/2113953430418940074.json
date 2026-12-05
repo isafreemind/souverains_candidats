@@ -4,13 +4,13 @@
   "text": "Première fois qu’un Centaure voit autre chose qu’une vache…",
   "url": "https://x.com/f_philippot/status/2113953430418940074",
   "publishedAt": "2026-10-24T11:19:07.000Z",
-  "observedAt": "2026-12-03T07:46:53.310Z",
+  "observedAt": "2026-12-05T01:05:59.959Z",
   "firstSeenAt": "2026-10-24T20:57:55.340Z",
   "isQuote": true,
   "metrics": {
-    "views": 77440,
+    "views": 77441,
     "likes": 7805,
-    "reposts": 1682,
+    "reposts": 1681,
     "replies": 155,
     "quotes": 22,
     "bookmarks": 71
@@ -748,6 +748,17 @@
         "views": 77440,
         "likes": 7805,
         "reposts": 1682,
+        "replies": 155,
+        "quotes": 22,
+        "bookmarks": 71
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:05:59.959Z",
+      "metrics": {
+        "views": 77441,
+        "likes": 7805,
+        "reposts": 1681,
         "replies": 155,
         "quotes": 22,
         "bookmarks": 71

@@ -4,11 +4,11 @@
   "text": "En ce jour de la Toussaint, pensons à ceux qui nous ont quittés et dont le souvenir illumine notre vie. \nUn moment émouvant de recueillement et d’espérance.",
   "url": "https://x.com/dupontaignan/status/2116772223985897791",
   "publishedAt": "2026-11-01T06:00:00.000Z",
-  "observedAt": "2026-12-03T07:48:53.018Z",
+  "observedAt": "2026-12-05T01:08:06.830Z",
   "firstSeenAt": "2026-11-01T13:36:13.444Z",
   "isQuote": false,
   "metrics": {
-    "views": 5872,
+    "views": 5874,
     "likes": 408,
     "reposts": 97,
     "replies": 13,
@@ -614,6 +614,17 @@
       "observedAt": "2026-12-03T07:48:53.018Z",
       "metrics": {
         "views": 5872,
+        "likes": 408,
+        "reposts": 97,
+        "replies": 13,
+        "quotes": 4,
+        "bookmarks": 6
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:08:06.830Z",
+      "metrics": {
+        "views": 5874,
         "likes": 408,
         "reposts": 97,
         "replies": 13,

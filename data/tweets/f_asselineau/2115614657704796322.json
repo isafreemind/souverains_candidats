@@ -4,12 +4,12 @@
   "text": "Découvrez, données chiffrées en main, le scandale de la censure médiatique de l'UPR.",
   "url": "https://x.com/f_asselineau/status/2115614657704796322",
   "publishedAt": "2026-10-29T01:20:15.000Z",
-  "observedAt": "2026-12-03T07:44:37.636Z",
+  "observedAt": "2026-12-05T01:03:53.849Z",
   "firstSeenAt": "2026-10-29T13:14:54.296Z",
   "isQuote": false,
   "metrics": {
-    "views": 32921,
-    "likes": 1762,
+    "views": 32930,
+    "likes": 1761,
     "reposts": 807,
     "replies": 49,
     "quotes": 31,
@@ -681,6 +681,17 @@
       "metrics": {
         "views": 32921,
         "likes": 1762,
+        "reposts": 807,
+        "replies": 49,
+        "quotes": 31,
+        "bookmarks": 73
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:03:53.849Z",
+      "metrics": {
+        "views": 32930,
+        "likes": 1761,
         "reposts": 807,
         "replies": 49,
         "quotes": 31,

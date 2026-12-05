@@ -1,0 +1,37 @@
+{
+  "id": "2128556188744982597",
+  "handle": "f_philippot",
+  "text": "Quand tu arrives en Enfer…",
+  "url": "https://x.com/f_philippot/status/2128556188744982597",
+  "publishedAt": "2026-12-03T18:25:16.000Z",
+  "observedAt": "2026-12-05T01:04:58.854Z",
+  "firstSeenAt": "2026-12-05T01:04:58.854Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 21758,
+    "likes": 1207,
+    "reposts": 263,
+    "replies": 117,
+    "quotes": 14,
+    "bookmarks": 24
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-05T01:04:58.854Z",
+      "metrics": {
+        "views": 21758,
+        "likes": 1207,
+        "reposts": 263,
+        "replies": 117,
+        "quotes": 14,
+        "bookmarks": 24
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-05T01:04:58.854Z",
+      "text": "Quand tu arrives en Enfer…"
+    }
+  ]
+}

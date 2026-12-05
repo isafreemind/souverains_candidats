@@ -4,11 +4,11 @@
   "text": "J’espère qu’ils vont évidemment tous désobéir à cette absolue bêtise de l’ARCOM.",
   "url": "https://x.com/f_philippot/status/2123892080468488369",
   "publishedAt": "2026-11-20T21:31:46.000Z",
-  "observedAt": "2026-12-03T07:46:08.636Z",
+  "observedAt": "2026-12-05T01:05:14.837Z",
   "firstSeenAt": "2026-11-21T00:03:10.173Z",
   "isQuote": true,
   "metrics": {
-    "views": 16907,
+    "views": 16912,
     "likes": 703,
     "reposts": 180,
     "replies": 21,
@@ -196,6 +196,17 @@
       "observedAt": "2026-12-03T07:46:08.636Z",
       "metrics": {
         "views": 16907,
+        "likes": 703,
+        "reposts": 180,
+        "replies": 21,
+        "quotes": 2,
+        "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:05:14.837Z",
+      "metrics": {
+        "views": 16912,
         "likes": 703,
         "reposts": 180,
         "replies": 21,

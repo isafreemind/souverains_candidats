@@ -4,11 +4,11 @@
   "text": "Il en fait des tonnes pour que ça dégénère !\n\nDESTITUEZ-LE !",
   "url": "https://x.com/f_philippot/status/2113727269541986306",
   "publishedAt": "2026-10-23T20:20:26.000Z",
-  "observedAt": "2026-12-03T07:46:53.310Z",
+  "observedAt": "2026-12-05T01:06:01.101Z",
   "firstSeenAt": "2026-10-23T21:31:02.948Z",
   "isQuote": true,
   "metrics": {
-    "views": 27327,
+    "views": 27328,
     "likes": 2968,
     "reposts": 751,
     "replies": 91,
@@ -768,6 +768,17 @@
       "observedAt": "2026-12-03T07:46:53.310Z",
       "metrics": {
         "views": 27327,
+        "likes": 2968,
+        "reposts": 751,
+        "replies": 91,
+        "quotes": 7,
+        "bookmarks": 26
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:06:01.101Z",
+      "metrics": {
+        "views": 27328,
         "likes": 2968,
         "reposts": 751,
         "replies": 91,

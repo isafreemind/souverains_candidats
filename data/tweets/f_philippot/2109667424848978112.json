@@ -4,12 +4,12 @@
   "text": "Et hop la France vient de faire un nouveau chèque de 600 millions pour l’Ukraine ! 🤡",
   "url": "https://x.com/f_philippot/status/2109667424848978112",
   "publishedAt": "2026-10-12T15:28:04.000Z",
-  "observedAt": "2026-12-03T07:47:34.972Z",
+  "observedAt": "2026-12-05T01:06:30.120Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 38070,
-    "likes": 2746,
+    "views": 38072,
+    "likes": 2745,
     "reposts": 1177,
     "replies": 117,
     "quotes": 31,
@@ -945,6 +945,17 @@
       "metrics": {
         "views": 38070,
         "likes": 2746,
+        "reposts": 1177,
+        "replies": 117,
+        "quotes": 31,
+        "bookmarks": 28
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:06:30.120Z",
+      "metrics": {
+        "views": 38072,
+        "likes": 2745,
         "reposts": 1177,
         "replies": 117,
         "quotes": 31,

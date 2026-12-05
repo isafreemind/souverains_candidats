@@ -4,11 +4,11 @@
   "text": "FAUX.\n\nVotre fausse info a été démontée 150 fois.",
   "url": "https://x.com/f_philippot/status/2123373619690741790",
   "publishedAt": "2026-11-19T11:11:35.000Z",
-  "observedAt": "2026-12-03T07:46:09.773Z",
+  "observedAt": "2026-12-05T01:05:15.968Z",
   "firstSeenAt": "2026-11-19T15:53:54.592Z",
   "isQuote": true,
   "metrics": {
-    "views": 12365,
+    "views": 12369,
     "likes": 790,
     "reposts": 222,
     "replies": 27,
@@ -229,6 +229,17 @@
       "observedAt": "2026-12-03T07:46:09.773Z",
       "metrics": {
         "views": 12365,
+        "likes": 790,
+        "reposts": 222,
+        "replies": 27,
+        "quotes": 4,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:05:15.968Z",
+      "metrics": {
+        "views": 12369,
         "likes": 790,
         "reposts": 222,
         "replies": 27,

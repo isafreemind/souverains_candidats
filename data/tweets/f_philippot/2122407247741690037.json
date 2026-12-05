@@ -4,11 +4,11 @@
   "text": "Mais, nous, pas de problème, on donnera quand même toujours plus !\n\nSatanée UE : tuons-la !\nFREXIT",
   "url": "https://x.com/f_philippot/status/2122407247741690037",
   "publishedAt": "2026-11-16T19:11:34.000Z",
-  "observedAt": "2026-12-03T07:46:11.739Z",
+  "observedAt": "2026-12-05T01:05:19.660Z",
   "firstSeenAt": "2026-11-17T01:54:37.853Z",
   "isQuote": true,
   "metrics": {
-    "views": 13920,
+    "views": 13922,
     "likes": 736,
     "reposts": 236,
     "replies": 19,
@@ -273,6 +273,17 @@
       "observedAt": "2026-12-03T07:46:11.739Z",
       "metrics": {
         "views": 13920,
+        "likes": 736,
+        "reposts": 236,
+        "replies": 19,
+        "quotes": 0,
+        "bookmarks": 12
+      }
+    },
+    {
+      "observedAt": "2026-12-05T01:05:19.660Z",
+      "metrics": {
+        "views": 13922,
         "likes": 736,
         "reposts": 236,
         "replies": 19,
