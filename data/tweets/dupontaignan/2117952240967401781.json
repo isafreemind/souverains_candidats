@@ -4,7 +4,7 @@
   "text": "LA HONTE !",
   "url": "https://x.com/dupontaignan/status/2117952240967401781",
   "publishedAt": "2026-11-04T12:08:58.000Z",
-  "observedAt": "2026-12-05T01:08:04.637Z",
+  "observedAt": "2026-12-05T15:47:37.392Z",
   "firstSeenAt": "2026-11-04T14:45:07.900Z",
   "isQuote": true,
   "metrics": {
@@ -557,6 +557,17 @@
     },
     {
       "observedAt": "2026-12-05T01:08:04.637Z",
+      "metrics": {
+        "views": 10391,
+        "likes": 204,
+        "reposts": 43,
+        "replies": 9,
+        "quotes": 0,
+        "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-05T15:47:37.392Z",
       "metrics": {
         "views": 10391,
         "likes": 204,

@@ -4,12 +4,12 @@
   "text": "LA DESTITUTION POUR MOTIF MÉDICAL S’IMPOSE !",
   "url": "https://x.com/dupontaignan/status/2112907567752216922",
   "publishedAt": "2026-10-21T14:03:14.000Z",
-  "observedAt": "2026-12-05T01:08:25.760Z",
+  "observedAt": "2026-12-05T15:47:46.825Z",
   "firstSeenAt": "2026-10-21T21:51:42.124Z",
   "isQuote": false,
   "metrics": {
     "views": 181038,
-    "likes": 12919,
+    "likes": 12918,
     "reposts": 4053,
     "replies": 661,
     "quotes": 138,
@@ -846,6 +846,17 @@
       "metrics": {
         "views": 181038,
         "likes": 12919,
+        "reposts": 4053,
+        "replies": 661,
+        "quotes": 138,
+        "bookmarks": 393
+      }
+    },
+    {
+      "observedAt": "2026-12-05T15:47:46.825Z",
+      "metrics": {
+        "views": 181038,
+        "likes": 12918,
         "reposts": 4053,
         "replies": 661,
         "quotes": 138,

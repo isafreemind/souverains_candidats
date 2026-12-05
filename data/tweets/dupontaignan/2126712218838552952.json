@@ -4,11 +4,11 @@
   "text": "Merci à @PhdeVilliers pour cette parole de vérité. Je porterai en 2027 votre bon sens !",
   "url": "https://x.com/dupontaignan/status/2126712218838552952",
   "publishedAt": "2026-11-28T16:18:00.000Z",
-  "observedAt": "2026-12-05T01:07:30.656Z",
+  "observedAt": "2026-12-05T15:47:12.558Z",
   "firstSeenAt": "2026-11-30T00:27:59.955Z",
   "isQuote": false,
   "metrics": {
-    "views": 17964,
+    "views": 17973,
     "likes": 881,
     "reposts": 208,
     "replies": 15,
@@ -64,6 +64,17 @@
       "observedAt": "2026-12-05T01:07:30.656Z",
       "metrics": {
         "views": 17964,
+        "likes": 881,
+        "reposts": 208,
+        "replies": 15,
+        "quotes": 1,
+        "bookmarks": 45
+      }
+    },
+    {
+      "observedAt": "2026-12-05T15:47:12.558Z",
+      "metrics": {
+        "views": 17973,
         "likes": 881,
         "reposts": 208,
         "replies": 15,

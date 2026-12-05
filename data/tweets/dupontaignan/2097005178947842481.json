@@ -4,11 +4,11 @@
   "text": "La SNCF annonce la suppression de 27 trains sur le RER D.\nEn février, avec Olivier Clodong, nous avions lancé une pétition. Des milliers d’usagers l’avaient signée. On nous avait répondu que « tout allait bien » et qu’on « alimentait la peur ».\nAujourd’hui, la catastrophe est là.\nNous demandons des solutions concrètes : les nouvelles rames promises depuis des années et le système Nextéo pour mieux réguler le trafic aux heures de pointe.\nSeule la pression des usagers peut faire bouger les choses.",
   "url": "https://x.com/dupontaignan/status/2097005178947842481",
   "publishedAt": "2026-09-07T16:52:49.000Z",
-  "observedAt": "2026-12-03T07:50:09.959Z",
+  "observedAt": "2026-12-05T15:48:26.168Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 11445,
+    "views": 11446,
     "likes": 409,
     "reposts": 182,
     "replies": 9,
@@ -878,6 +878,17 @@
       "observedAt": "2026-12-03T07:50:09.959Z",
       "metrics": {
         "views": 11445,
+        "likes": 409,
+        "reposts": 182,
+        "replies": 9,
+        "quotes": 3,
+        "bookmarks": 6
+      }
+    },
+    {
+      "observedAt": "2026-12-05T15:48:26.168Z",
+      "metrics": {
+        "views": 11446,
         "likes": 409,
         "reposts": 182,
         "replies": 9,
