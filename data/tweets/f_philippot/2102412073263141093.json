@@ -4,12 +4,12 @@
   "text": "Il faut absolument remettre ça ici maintenant ! ⤵️\n(Merci de diffuser)",
   "url": "https://x.com/f_philippot/status/2102412073263141093",
   "publishedAt": "2026-09-22T14:57:53.000Z",
-  "observedAt": "2026-12-05T01:07:04.180Z",
+  "observedAt": "2026-12-06T15:48:45.685Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
     "views": 24644,
-    "likes": 2241,
+    "likes": 2240,
     "reposts": 860,
     "replies": 76,
     "quotes": 6,
@@ -956,6 +956,17 @@
       "metrics": {
         "views": 24644,
         "likes": 2241,
+        "reposts": 860,
+        "replies": 76,
+        "quotes": 6,
+        "bookmarks": 19
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:48:45.685Z",
+      "metrics": {
+        "views": 24644,
+        "likes": 2240,
         "reposts": 860,
         "replies": 76,
         "quotes": 6,

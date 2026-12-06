@@ -4,11 +4,11 @@
   "text": "13 novembre : ne rien oublier 🇫🇷",
   "url": "https://x.com/f_philippot/status/2121146571261935632",
   "publishedAt": "2026-11-13T07:42:06.000Z",
-  "observedAt": "2026-12-05T01:05:28.645Z",
+  "observedAt": "2026-12-06T15:48:09.891Z",
   "firstSeenAt": "2026-11-13T14:42:49.726Z",
   "isQuote": false,
   "metrics": {
-    "views": 9014,
+    "views": 9015,
     "likes": 521,
     "reposts": 145,
     "replies": 15,
@@ -361,6 +361,17 @@
       "observedAt": "2026-12-05T01:05:28.645Z",
       "metrics": {
         "views": 9014,
+        "likes": 521,
+        "reposts": 145,
+        "replies": 15,
+        "quotes": 1,
+        "bookmarks": 8
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:48:09.891Z",
+      "metrics": {
+        "views": 9015,
         "likes": 521,
         "reposts": 145,
         "replies": 15,

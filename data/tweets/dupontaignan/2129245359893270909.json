@@ -1,0 +1,37 @@
+{
+  "id": "2129245359893270909",
+  "handle": "dupontaignan",
+  "text": "Venez nombreux au marché de Noël de Yerres ! Une grande roue pour prendre un peu de hauteur…..",
+  "url": "https://x.com/dupontaignan/status/2129245359893270909",
+  "publishedAt": "2026-12-05T16:03:47.000Z",
+  "observedAt": "2026-12-06T15:49:03.065Z",
+  "firstSeenAt": "2026-12-06T15:49:03.065Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 6122,
+    "likes": 342,
+    "reposts": 84,
+    "replies": 23,
+    "quotes": 0,
+    "bookmarks": 3
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-06T15:49:03.065Z",
+      "metrics": {
+        "views": 6122,
+        "likes": 342,
+        "reposts": 84,
+        "replies": 23,
+        "quotes": 0,
+        "bookmarks": 3
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-06T15:49:03.065Z",
+      "text": "Venez nombreux au marché de Noël de Yerres ! Une grande roue pour prendre un peu de hauteur….."
+    }
+  ]
+}

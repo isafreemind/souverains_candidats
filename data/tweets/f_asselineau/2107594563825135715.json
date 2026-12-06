@@ -4,11 +4,11 @@
   "text": "La Bourse, le Pont du Garigliano, Issy-les-Moulineaux, les abords de la Bibliothèque François Mitterrand...",
   "url": "https://x.com/f_asselineau/status/2107594563825135715",
   "publishedAt": "2026-10-06T22:11:15.000Z",
-  "observedAt": "2026-12-05T15:46:18.867Z",
+  "observedAt": "2026-12-06T15:47:24.383Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 19417,
+    "views": 19419,
     "likes": 971,
     "reposts": 192,
     "replies": 21,
@@ -977,6 +977,17 @@
       "observedAt": "2026-12-05T15:46:18.867Z",
       "metrics": {
         "views": 19417,
+        "likes": 971,
+        "reposts": 192,
+        "replies": 21,
+        "quotes": 1,
+        "bookmarks": 9
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:47:24.383Z",
+      "metrics": {
+        "views": 19419,
         "likes": 971,
         "reposts": 192,
         "replies": 21,

@@ -4,11 +4,11 @@
   "text": "Eh oui il faut passer aux parrainages citoyens : 150 000 Français inscrits sur les listes électorales pourront parrainer un candidat !",
   "url": "https://x.com/f_philippot/status/2125988821401526604",
   "publishedAt": "2026-11-26T16:23:28.000Z",
-  "observedAt": "2026-12-05T01:05:03.930Z",
+  "observedAt": "2026-12-06T15:47:58.644Z",
   "firstSeenAt": "2026-11-26T17:03:21.046Z",
   "isQuote": true,
   "metrics": {
-    "views": 13585,
+    "views": 13602,
     "likes": 405,
     "reposts": 119,
     "replies": 24,
@@ -108,6 +108,17 @@
       "observedAt": "2026-12-05T01:05:03.930Z",
       "metrics": {
         "views": 13585,
+        "likes": 405,
+        "reposts": 119,
+        "replies": 24,
+        "quotes": 1,
+        "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:47:58.644Z",
+      "metrics": {
+        "views": 13602,
         "likes": 405,
         "reposts": 119,
         "replies": 24,

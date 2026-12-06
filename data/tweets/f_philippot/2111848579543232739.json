@@ -4,12 +4,12 @@
   "text": "Le maire d’Orléans demande à Macron d’activer l’article 16, les pleins pouvoirs…",
   "url": "https://x.com/f_philippot/status/2111848579543232739",
   "publishedAt": "2026-10-18T15:55:12.000Z",
-  "observedAt": "2026-12-05T01:06:05.630Z",
+  "observedAt": "2026-12-06T15:48:24.615Z",
   "firstSeenAt": "2026-10-18T20:53:19.232Z",
   "isQuote": false,
   "metrics": {
-    "views": 63440,
-    "likes": 660,
+    "views": 63454,
+    "likes": 661,
     "reposts": 367,
     "replies": 210,
     "quotes": 47,
@@ -890,6 +890,17 @@
       "metrics": {
         "views": 63440,
         "likes": 660,
+        "reposts": 367,
+        "replies": 210,
+        "quotes": 47,
+        "bookmarks": 66
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:48:24.615Z",
+      "metrics": {
+        "views": 63454,
+        "likes": 661,
         "reposts": 367,
         "replies": 210,
         "quotes": 47,

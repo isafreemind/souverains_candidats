@@ -4,13 +4,13 @@
   "text": "Ça y est il lance son opération « Annulation de l’élection présidentielle » !",
   "url": "https://x.com/f_philippot/status/2100553189183418608",
   "publishedAt": "2026-09-17T11:51:21.000Z",
-  "observedAt": "2026-12-03T07:48:07.490Z",
+  "observedAt": "2026-12-06T15:48:49.491Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 113774,
-    "likes": 3593,
-    "reposts": 1487,
+    "views": 113775,
+    "likes": 3594,
+    "reposts": 1486,
     "replies": 363,
     "quotes": 73,
     "bookmarks": 95
@@ -935,6 +935,17 @@
         "views": 113774,
         "likes": 3593,
         "reposts": 1487,
+        "replies": 363,
+        "quotes": 73,
+        "bookmarks": 95
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:48:49.491Z",
+      "metrics": {
+        "views": 113775,
+        "likes": 3594,
+        "reposts": 1486,
         "replies": 363,
         "quotes": 73,
         "bookmarks": 95

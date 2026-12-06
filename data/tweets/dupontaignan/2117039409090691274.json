@@ -4,7 +4,7 @@
   "text": "C’est pourquoi je suis candidat à l’election présidentielle de 2027.  La liberté ou la mort !",
   "url": "https://x.com/dupontaignan/status/2117039409090691274",
   "publishedAt": "2026-11-01T23:41:42.000Z",
-  "observedAt": "2026-12-05T15:47:40.034Z",
+  "observedAt": "2026-12-06T15:49:32.513Z",
   "firstSeenAt": "2026-11-02T16:14:39.211Z",
   "isQuote": true,
   "metrics": {
@@ -612,6 +612,17 @@
     },
     {
       "observedAt": "2026-12-05T15:47:40.034Z",
+      "metrics": {
+        "views": 8396,
+        "likes": 116,
+        "reposts": 22,
+        "replies": 26,
+        "quotes": 1,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:49:32.513Z",
       "metrics": {
         "views": 8396,
         "likes": 116,

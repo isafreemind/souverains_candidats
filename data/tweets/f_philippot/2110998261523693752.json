@@ -4,11 +4,11 @@
   "text": "Avec Glucksmann et l’UE ? 😂",
   "url": "https://x.com/f_philippot/status/2110998261523693752",
   "publishedAt": "2026-10-16T07:36:20.000Z",
-  "observedAt": "2026-12-05T01:06:09.396Z",
+  "observedAt": "2026-12-06T15:48:27.000Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 16458,
+    "views": 16459,
     "likes": 950,
     "reposts": 213,
     "replies": 64,
@@ -955,6 +955,17 @@
       "observedAt": "2026-12-05T01:06:09.396Z",
       "metrics": {
         "views": 16458,
+        "likes": 950,
+        "reposts": 213,
+        "replies": 64,
+        "quotes": 5,
+        "bookmarks": 8
+      }
+    },
+    {
+      "observedAt": "2026-12-06T15:48:27.000Z",
+      "metrics": {
+        "views": 16459,
         "likes": 950,
         "reposts": 213,
         "replies": 64,
