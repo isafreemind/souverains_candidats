@@ -4,12 +4,12 @@
   "text": "Honteux",
   "url": "https://x.com/f_philippot/status/2114412554252423374",
   "publishedAt": "2026-10-25T17:43:31.000Z",
-  "observedAt": "2026-12-07T00:22:37.364Z",
+  "observedAt": "2026-12-07T19:53:22.618Z",
   "firstSeenAt": "2026-10-25T20:58:32.072Z",
   "isQuote": true,
   "metrics": {
     "views": 33721,
-    "likes": 2498,
+    "likes": 2496,
     "reposts": 508,
     "replies": 98,
     "quotes": 9,
@@ -758,6 +758,17 @@
       "metrics": {
         "views": 33721,
         "likes": 2498,
+        "reposts": 508,
+        "replies": 98,
+        "quotes": 9,
+        "bookmarks": 25
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:53:22.618Z",
+      "metrics": {
+        "views": 33721,
+        "likes": 2496,
         "reposts": 508,
         "replies": 98,
         "quotes": 9,

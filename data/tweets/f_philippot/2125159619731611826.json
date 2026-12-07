@@ -4,11 +4,11 @@
   "text": "L’air de rien on vous ajoute Christine Lagarde dans le dernier baromètre de popularité sorti ce matin…\n\nLe Système agitera-t-il son joker début 2027 ? Ça y ressemble très fort !",
   "url": "https://x.com/f_philippot/status/2125159619731611826",
   "publishedAt": "2026-11-24T09:28:31.000Z",
-  "observedAt": "2026-12-07T00:22:19.466Z",
+  "observedAt": "2026-12-07T19:53:04.350Z",
   "firstSeenAt": "2026-11-24T17:56:18.462Z",
   "isQuote": false,
   "metrics": {
-    "views": 13187,
+    "views": 13188,
     "likes": 394,
     "reposts": 121,
     "replies": 28,
@@ -163,6 +163,17 @@
       "observedAt": "2026-12-07T00:22:19.466Z",
       "metrics": {
         "views": 13187,
+        "likes": 394,
+        "reposts": 121,
+        "replies": 28,
+        "quotes": 1,
+        "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:53:04.350Z",
+      "metrics": {
+        "views": 13188,
         "likes": 394,
         "reposts": 121,
         "replies": 28,

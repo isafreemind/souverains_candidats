@@ -4,11 +4,11 @@
   "text": "À 19h ce vendredi 11/09 grand direct YouTube sur ma chaîne ! 🇫🇷",
   "url": "https://x.com/f_philippot/status/2098427791058293197",
   "publishedAt": "2026-09-11T15:05:46.000Z",
-  "observedAt": "2026-12-07T00:23:13.460Z",
+  "observedAt": "2026-12-07T19:53:55.505Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 14466,
+    "views": 14467,
     "likes": 188,
     "reposts": 56,
     "replies": 11,
@@ -900,6 +900,17 @@
       "observedAt": "2026-12-07T00:23:13.460Z",
       "metrics": {
         "views": 14466,
+        "likes": 188,
+        "reposts": 56,
+        "replies": 11,
+        "quotes": 1,
+        "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:53:55.505Z",
+      "metrics": {
+        "views": 14467,
         "likes": 188,
         "reposts": 56,
         "replies": 11,

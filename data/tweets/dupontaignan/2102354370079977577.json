@@ -4,11 +4,11 @@
   "text": "Merci à Léon XIV de nous épargner Macron. Nous pourrons enfin prier en paix à Notre-Dame de Paris !",
   "url": "https://x.com/dupontaignan/status/2102354370079977577",
   "publishedAt": "2026-09-22T11:08:36.000Z",
-  "observedAt": "2026-12-07T00:24:03.386Z",
+  "observedAt": "2026-12-07T19:54:45.347Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 27463,
+    "views": 27465,
     "likes": 2690,
     "reposts": 638,
     "replies": 175,
@@ -977,6 +977,17 @@
       "observedAt": "2026-12-07T00:24:03.386Z",
       "metrics": {
         "views": 27463,
+        "likes": 2690,
+        "reposts": 638,
+        "replies": 175,
+        "quotes": 19,
+        "bookmarks": 19
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:54:45.347Z",
+      "metrics": {
+        "views": 27465,
         "likes": 2690,
         "reposts": 638,
         "replies": 175,

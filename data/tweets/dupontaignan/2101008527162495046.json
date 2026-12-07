@@ -4,11 +4,11 @@
   "text": "Déclaration folle de Macron, voulant faire diversion de graves problèmes des Français en nous entraînant vers la guerre.",
   "url": "https://x.com/dupontaignan/status/2101008527162495046",
   "publishedAt": "2026-09-18T18:00:42.000Z",
-  "observedAt": "2026-12-07T00:24:07.617Z",
+  "observedAt": "2026-12-07T19:54:49.158Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 26793,
+    "views": 26795,
     "likes": 2062,
     "reposts": 692,
     "replies": 185,
@@ -966,6 +966,17 @@
       "observedAt": "2026-12-07T00:24:07.617Z",
       "metrics": {
         "views": 26793,
+        "likes": 2062,
+        "reposts": 692,
+        "replies": 185,
+        "quotes": 29,
+        "bookmarks": 49
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:54:49.158Z",
+      "metrics": {
+        "views": 26795,
         "likes": 2062,
         "reposts": 692,
         "replies": 185,

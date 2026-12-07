@@ -4,12 +4,12 @@
   "text": "HONTE À EUX ! Jusqu’où iront-ils ? Ce soir, tous les Français pleurent ce qu’est devenu leur pays…",
   "url": "https://x.com/dupontaignan/status/2111548321118744979",
   "publishedAt": "2026-10-17T20:02:05.000Z",
-  "observedAt": "2026-12-07T00:23:48.496Z",
+  "observedAt": "2026-12-07T19:54:34.699Z",
   "firstSeenAt": "2026-10-17T20:43:42.925Z",
   "isQuote": false,
   "metrics": {
     "views": 17404,
-    "likes": 2192,
+    "likes": 2191,
     "reposts": 636,
     "replies": 131,
     "quotes": 15,
@@ -967,6 +967,17 @@
       "metrics": {
         "views": 17404,
         "likes": 2192,
+        "reposts": 636,
+        "replies": 131,
+        "quotes": 15,
+        "bookmarks": 27
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:54:34.699Z",
+      "metrics": {
+        "views": 17404,
+        "likes": 2191,
         "reposts": 636,
         "replies": 131,
         "quotes": 15,

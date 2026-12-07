@@ -4,14 +4,14 @@
   "text": "Je ne participerai jamais à ce dîner de cons, avec les responsables du chaos actuel.",
   "url": "https://x.com/dupontaignan/status/2128006248314307027",
   "publishedAt": "2026-12-02T06:00:00.000Z",
-  "observedAt": "2026-12-07T00:23:24.946Z",
+  "observedAt": "2026-12-07T19:54:07.737Z",
   "firstSeenAt": "2026-12-03T07:48:22.811Z",
   "isQuote": false,
   "metrics": {
-    "views": 13394,
+    "views": 13414,
     "likes": 951,
     "reposts": 241,
-    "replies": 40,
+    "replies": 39,
     "quotes": 5,
     "bookmarks": 18
   },
@@ -67,6 +67,17 @@
         "likes": 951,
         "reposts": 241,
         "replies": 40,
+        "quotes": 5,
+        "bookmarks": 18
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:54:07.737Z",
+      "metrics": {
+        "views": 13414,
+        "likes": 951,
+        "reposts": 241,
+        "replies": 39,
         "quotes": 5,
         "bookmarks": 18
       }

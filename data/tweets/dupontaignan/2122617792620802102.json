@@ -4,11 +4,11 @@
   "text": "Aujourd’hui, il y a beaucoup plus de risques à rester dans l’UE qu’à en sortir !",
   "url": "https://x.com/dupontaignan/status/2122617792620802102",
   "publishedAt": "2026-11-17T09:08:12.000Z",
-  "observedAt": "2026-12-07T00:23:34.775Z",
+  "observedAt": "2026-12-07T19:54:14.969Z",
   "firstSeenAt": "2026-11-17T16:13:20.533Z",
   "isQuote": false,
   "metrics": {
-    "views": 7862,
+    "views": 7863,
     "likes": 407,
     "reposts": 112,
     "replies": 27,
@@ -306,6 +306,17 @@
       "observedAt": "2026-12-07T00:23:34.775Z",
       "metrics": {
         "views": 7862,
+        "likes": 407,
+        "reposts": 112,
+        "replies": 27,
+        "quotes": 2,
+        "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:54:14.969Z",
+      "metrics": {
+        "views": 7863,
         "likes": 407,
         "reposts": 112,
         "replies": 27,

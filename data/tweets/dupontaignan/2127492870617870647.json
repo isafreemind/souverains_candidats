@@ -4,11 +4,11 @@
   "text": "📺 Retrouvez-moi demain, à 07h35, dans l'émission « Face à @EliMartichoux » sur @TF1Info.",
   "url": "https://x.com/dupontaignan/status/2127492870617870647",
   "publishedAt": "2026-11-30T20:00:01.000Z",
-  "observedAt": "2026-12-07T00:23:27.169Z",
+  "observedAt": "2026-12-07T19:54:08.791Z",
   "firstSeenAt": "2026-12-02T02:59:48.620Z",
   "isQuote": false,
   "metrics": {
-    "views": 2728,
+    "views": 2737,
     "likes": 31,
     "reposts": 10,
     "replies": 1,
@@ -75,6 +75,17 @@
       "observedAt": "2026-12-07T00:23:27.169Z",
       "metrics": {
         "views": 2728,
+        "likes": 31,
+        "reposts": 10,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:54:08.791Z",
+      "metrics": {
+        "views": 2737,
         "likes": 31,
         "reposts": 10,
         "replies": 1,

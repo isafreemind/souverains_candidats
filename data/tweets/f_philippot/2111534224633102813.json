@@ -4,12 +4,12 @@
   "text": "C’est horrible !\n\nLe feu n’en finit plus de consumer la France.\nLe cauchemar doit cesser. Les Français doivent reprendre leur pays.",
   "url": "https://x.com/f_philippot/status/2111534224633102813",
   "publishedAt": "2026-10-17T19:06:04.000Z",
-  "observedAt": "2026-12-07T00:22:41.502Z",
+  "observedAt": "2026-12-07T19:53:27.045Z",
   "firstSeenAt": "2026-10-17T20:42:58.047Z",
   "isQuote": true,
   "metrics": {
     "views": 33611,
-    "likes": 2097,
+    "likes": 2095,
     "reposts": 641,
     "replies": 130,
     "quotes": 12,
@@ -934,6 +934,17 @@
       "metrics": {
         "views": 33611,
         "likes": 2097,
+        "reposts": 641,
+        "replies": 130,
+        "quotes": 12,
+        "bookmarks": 41
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:53:27.045Z",
+      "metrics": {
+        "views": 33611,
+        "likes": 2095,
         "reposts": 641,
         "replies": 130,
         "quotes": 12,

@@ -4,11 +4,11 @@
   "text": "Bravo Marc il ne faut pas les lâcher sur les conflits d’intérêts !",
   "url": "https://x.com/f_philippot/status/2124933950820786520",
   "publishedAt": "2026-11-23T18:31:47.000Z",
-  "observedAt": "2026-12-07T00:22:19.466Z",
+  "observedAt": "2026-12-07T19:53:04.350Z",
   "firstSeenAt": "2026-11-24T17:56:18.462Z",
   "isQuote": true,
   "metrics": {
-    "views": 17509,
+    "views": 17510,
     "likes": 1619,
     "reposts": 554,
     "replies": 19,
@@ -163,6 +163,17 @@
       "observedAt": "2026-12-07T00:22:19.466Z",
       "metrics": {
         "views": 17509,
+        "likes": 1619,
+        "reposts": 554,
+        "replies": 19,
+        "quotes": 3,
+        "bookmarks": 24
+      }
+    },
+    {
+      "observedAt": "2026-12-07T19:53:04.350Z",
+      "metrics": {
+        "views": 17510,
         "likes": 1619,
         "reposts": 554,
         "replies": 19,
