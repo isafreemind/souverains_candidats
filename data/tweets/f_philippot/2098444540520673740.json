@@ -4,13 +4,13 @@
   "text": "Bravo à l’AFD qui ne laisse rien passer !",
   "url": "https://x.com/f_philippot/status/2098444540520673740",
   "publishedAt": "2026-09-11T16:12:20.000Z",
-  "observedAt": "2026-12-06T15:48:52.137Z",
+  "observedAt": "2026-12-07T00:23:13.460Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
     "views": 41227,
     "likes": 3270,
-    "reposts": 747,
+    "reposts": 746,
     "replies": 42,
     "quotes": 1,
     "bookmarks": 37
@@ -891,6 +891,17 @@
         "views": 41227,
         "likes": 3270,
         "reposts": 747,
+        "replies": 42,
+        "quotes": 1,
+        "bookmarks": 37
+      }
+    },
+    {
+      "observedAt": "2026-12-07T00:23:13.460Z",
+      "metrics": {
+        "views": 41227,
+        "likes": 3270,
+        "reposts": 746,
         "replies": 42,
         "quotes": 1,
         "bookmarks": 37

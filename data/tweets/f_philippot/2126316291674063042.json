@@ -4,14 +4,14 @@
   "text": "Ce serait formidable si c’était vrai !… 😂\n\n…Mais ça mènerait en réalité à Meloni ou Tsipras, c’est à dire grosso modo la même soupe que la situation actuelle !",
   "url": "https://x.com/f_philippot/status/2126316291674063042",
   "publishedAt": "2026-11-27T14:04:43.000Z",
-  "observedAt": "2026-12-06T15:47:57.560Z",
+  "observedAt": "2026-12-07T00:22:18.487Z",
   "firstSeenAt": "2026-11-28T01:30:21.663Z",
   "isQuote": true,
   "metrics": {
-    "views": 16233,
+    "views": 16234,
     "likes": 383,
     "reposts": 106,
-    "replies": 15,
+    "replies": 14,
     "quotes": 1,
     "bookmarks": 11
   },
@@ -100,6 +100,17 @@
         "likes": 383,
         "reposts": 106,
         "replies": 15,
+        "quotes": 1,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-07T00:22:18.487Z",
+      "metrics": {
+        "views": 16234,
+        "likes": 383,
+        "reposts": 106,
+        "replies": 14,
         "quotes": 1,
         "bookmarks": 11
       }

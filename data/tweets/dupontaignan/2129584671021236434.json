@@ -4,16 +4,16 @@
   "text": "Ne vous étonnez pas @Beatrice_Rosen, ils sont au service de la destruction de la France.",
   "url": "https://x.com/dupontaignan/status/2129584671021236434",
   "publishedAt": "2026-12-06T14:32:05.000Z",
-  "observedAt": "2026-12-06T15:49:03.065Z",
+  "observedAt": "2026-12-07T00:23:23.824Z",
   "firstSeenAt": "2026-12-06T15:49:03.065Z",
   "isQuote": true,
   "metrics": {
-    "views": 1657,
-    "likes": 85,
-    "reposts": 28,
-    "replies": 2,
+    "views": 5609,
+    "likes": 312,
+    "reposts": 97,
+    "replies": 5,
     "quotes": 0,
-    "bookmarks": 1
+    "bookmarks": 3
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 2,
         "quotes": 0,
         "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-07T00:23:23.824Z",
+      "metrics": {
+        "views": 5609,
+        "likes": 312,
+        "reposts": 97,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 3
       }
     }
   ],

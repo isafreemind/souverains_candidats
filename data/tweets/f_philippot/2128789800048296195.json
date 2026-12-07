@@ -4,13 +4,13 @@
   "text": "Non !\n\nVive AIR FRANCE 🇫🇷 !",
   "url": "https://x.com/f_philippot/status/2128789800048296195",
   "publishedAt": "2026-12-04T09:53:33.000Z",
-  "observedAt": "2026-12-06T15:47:48.812Z",
+  "observedAt": "2026-12-07T00:22:15.408Z",
   "firstSeenAt": "2026-12-05T01:04:58.854Z",
   "isQuote": true,
   "metrics": {
-    "views": 13002,
-    "likes": 416,
-    "reposts": 110,
+    "views": 13096,
+    "likes": 420,
+    "reposts": 112,
     "replies": 28,
     "quotes": 5,
     "bookmarks": 6
@@ -33,6 +33,17 @@
         "views": 13002,
         "likes": 416,
         "reposts": 110,
+        "replies": 28,
+        "quotes": 5,
+        "bookmarks": 6
+      }
+    },
+    {
+      "observedAt": "2026-12-07T00:22:15.408Z",
+      "metrics": {
+        "views": 13096,
+        "likes": 420,
+        "reposts": 112,
         "replies": 28,
         "quotes": 5,
         "bookmarks": 6

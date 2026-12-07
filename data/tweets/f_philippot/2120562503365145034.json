@@ -4,7 +4,7 @@
   "text": "POLEXIT 🇵🇱 \nFREXIT 🇫🇷",
   "url": "https://x.com/f_philippot/status/2120562503365145034",
   "publishedAt": "2026-11-11T17:01:13.000Z",
-  "observedAt": "2026-12-06T15:48:09.891Z",
+  "observedAt": "2026-12-07T00:22:26.145Z",
   "firstSeenAt": "2026-11-12T00:50:57.141Z",
   "isQuote": true,
   "metrics": {
@@ -403,6 +403,17 @@
     },
     {
       "observedAt": "2026-12-06T15:48:09.891Z",
+      "metrics": {
+        "views": 14231,
+        "likes": 969,
+        "reposts": 252,
+        "replies": 29,
+        "quotes": 2,
+        "bookmarks": 15
+      }
+    },
+    {
+      "observedAt": "2026-12-07T00:22:26.145Z",
       "metrics": {
         "views": 14231,
         "likes": 969,

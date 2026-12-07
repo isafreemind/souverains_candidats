@@ -1,0 +1,72 @@
+{
+  "observedAt": "2026-12-07T00:21:19.167Z",
+  "source": "https://api.fxtwitter.com",
+  "lookbackDays": 90,
+  "maxPages": 100,
+  "pageSize": 20,
+  "recoveries": [
+    {
+      "handle": "f_asselineau",
+      "reason": "Timeline standard interrompue : Error: FxTwitter HTTP 404. Reprise alternative au même curseur."
+    },
+    {
+      "handle": "f_philippot",
+      "reason": "Timeline standard vide avant la limite temporelle ; reprise alternative au dernier curseur."
+    }
+  ],
+  "followers": [
+    {
+      "handle": "f_asselineau",
+      "followers": 386708,
+      "observedAt": "2026-12-07T00:21:19.459Z"
+    },
+    {
+      "handle": "f_philippot",
+      "followers": 523688,
+      "observedAt": "2026-12-07T00:22:11.688Z"
+    },
+    {
+      "handle": "dupontaignan",
+      "followers": 469671,
+      "observedAt": "2026-12-07T00:23:22.280Z"
+    }
+  ],
+  "coverage": [
+    {
+      "handle": "f_asselineau",
+      "observedAt": "2026-12-07T00:21:19.167Z",
+      "lookbackDays": 90,
+      "pages": 23,
+      "accepted": 345,
+      "excluded": 50,
+      "invalid": 0,
+      "reachedCutoff": true,
+      "exhausted": false,
+      "error": null
+    },
+    {
+      "handle": "f_philippot",
+      "observedAt": "2026-12-07T00:21:19.167Z",
+      "lookbackDays": 90,
+      "pages": 47,
+      "accepted": 827,
+      "excluded": 49,
+      "invalid": 0,
+      "reachedCutoff": true,
+      "exhausted": false,
+      "error": null
+    },
+    {
+      "handle": "dupontaignan",
+      "observedAt": "2026-12-07T00:21:19.167Z",
+      "lookbackDays": 90,
+      "pages": 39,
+      "accepted": 578,
+      "excluded": 147,
+      "invalid": 0,
+      "reachedCutoff": true,
+      "exhausted": false,
+      "error": null
+    }
+  ]
+}

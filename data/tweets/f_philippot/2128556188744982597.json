@@ -4,12 +4,12 @@
   "text": "Quand tu arrives en Enfer…",
   "url": "https://x.com/f_philippot/status/2128556188744982597",
   "publishedAt": "2026-12-03T18:25:16.000Z",
-  "observedAt": "2026-12-06T15:47:54.861Z",
+  "observedAt": "2026-12-07T00:22:15.408Z",
   "firstSeenAt": "2026-12-05T01:04:58.854Z",
   "isQuote": false,
   "metrics": {
-    "views": 23401,
-    "likes": 1230,
+    "views": 23785,
+    "likes": 1233,
     "reposts": 269,
     "replies": 115,
     "quotes": 14,
@@ -32,6 +32,17 @@
       "metrics": {
         "views": 23401,
         "likes": 1230,
+        "reposts": 269,
+        "replies": 115,
+        "quotes": 14,
+        "bookmarks": 25
+      }
+    },
+    {
+      "observedAt": "2026-12-07T00:22:15.408Z",
+      "metrics": {
+        "views": 23785,
+        "likes": 1233,
         "reposts": 269,
         "replies": 115,
         "quotes": 14,
