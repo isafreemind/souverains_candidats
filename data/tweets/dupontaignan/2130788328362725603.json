@@ -1,0 +1,37 @@
+{
+  "id": "2130788328362725603",
+  "handle": "dupontaignan",
+  "text": "Bravo à @AlexandrePesey_ pour son nouveau livre passionnant.\n\nÀ lire absolument.",
+  "url": "https://x.com/dupontaignan/status/2130788328362725603",
+  "publishedAt": "2026-12-09T22:15:00.000Z",
+  "observedAt": "2026-12-16T02:31:15.283Z",
+  "firstSeenAt": "2026-12-16T02:31:15.283Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 4170,
+    "likes": 63,
+    "reposts": 19,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-16T02:31:15.283Z",
+      "metrics": {
+        "views": 4170,
+        "likes": 63,
+        "reposts": 19,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 1
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-16T02:31:15.283Z",
+      "text": "Bravo à @AlexandrePesey_ pour son nouveau livre passionnant.\n\nÀ lire absolument."
+    }
+  ]
+}

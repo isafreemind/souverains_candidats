@@ -1,0 +1,37 @@
+{
+  "id": "2131328392935129517",
+  "handle": "f_philippot",
+  "text": "RDV au Grand rassemblement pour la PAIX : ce samedi 12/12 à 15h Champ-de-Mars (place Jacques Rueff) !",
+  "url": "https://x.com/f_philippot/status/2131328392935129517",
+  "publishedAt": "2026-12-11T10:01:01.000Z",
+  "observedAt": "2026-12-16T02:29:07.712Z",
+  "firstSeenAt": "2026-12-16T02:29:07.712Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 10134,
+    "likes": 461,
+    "reposts": 163,
+    "replies": 28,
+    "quotes": 3,
+    "bookmarks": 2
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-16T02:29:07.712Z",
+      "metrics": {
+        "views": 10134,
+        "likes": 461,
+        "reposts": 163,
+        "replies": 28,
+        "quotes": 3,
+        "bookmarks": 2
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-16T02:29:07.712Z",
+      "text": "RDV au Grand rassemblement pour la PAIX : ce samedi 12/12 à 15h Champ-de-Mars (place Jacques Rueff) !"
+    }
+  ]
+}

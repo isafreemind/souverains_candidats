@@ -4,11 +4,11 @@
   "text": "À relayer partout ! ⤵️",
   "url": "https://x.com/f_philippot/status/2104229763883602197",
   "publishedAt": "2026-09-27T15:20:45.000Z",
-  "observedAt": "2026-12-07T19:53:39.348Z",
+  "observedAt": "2026-12-16T02:30:22.998Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 30319,
+    "views": 30320,
     "likes": 1270,
     "reposts": 634,
     "replies": 40,
@@ -988,6 +988,17 @@
       "observedAt": "2026-12-07T19:53:39.348Z",
       "metrics": {
         "views": 30319,
+        "likes": 1270,
+        "reposts": 634,
+        "replies": 40,
+        "quotes": 6,
+        "bookmarks": 46
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:30:22.998Z",
+      "metrics": {
+        "views": 30320,
         "likes": 1270,
         "reposts": 634,
         "replies": 40,

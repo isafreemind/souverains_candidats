@@ -1,0 +1,37 @@
+{
+  "id": "2132884389533282768",
+  "handle": "f_philippot",
+  "text": "ÉNORME ! Record battu !\n\nDEXIT\nFREXIT\n\nLiberté \nIndépendance !",
+  "url": "https://x.com/f_philippot/status/2132884389533282768",
+  "publishedAt": "2026-12-15T17:04:00.000Z",
+  "observedAt": "2026-12-16T02:29:04.075Z",
+  "firstSeenAt": "2026-12-16T02:29:04.075Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 7734,
+    "likes": 391,
+    "reposts": 122,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 5
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-16T02:29:04.075Z",
+      "metrics": {
+        "views": 7734,
+        "likes": 391,
+        "reposts": 122,
+        "replies": 15,
+        "quotes": 0,
+        "bookmarks": 5
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-16T02:29:04.075Z",
+      "text": "ÉNORME ! Record battu !\n\nDEXIT\nFREXIT\n\nLiberté \nIndépendance !"
+    }
+  ]
+}

@@ -4,12 +4,12 @@
   "text": "Pfizerman démissionne : excellent !",
   "url": "https://x.com/f_philippot/status/2103212544886468853",
   "publishedAt": "2026-09-24T19:58:41.000Z",
-  "observedAt": "2026-12-07T19:53:40.350Z",
+  "observedAt": "2026-12-16T02:30:24.660Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
     "views": 24961,
-    "likes": 1380,
+    "likes": 1378,
     "reposts": 526,
     "replies": 52,
     "quotes": 5,
@@ -989,6 +989,17 @@
       "metrics": {
         "views": 24961,
         "likes": 1380,
+        "reposts": 526,
+        "replies": 52,
+        "quotes": 5,
+        "bookmarks": 28
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:30:24.660Z",
+      "metrics": {
+        "views": 24961,
+        "likes": 1378,
         "reposts": 526,
         "replies": 52,
         "quotes": 5,

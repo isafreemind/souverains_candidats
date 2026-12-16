@@ -4,12 +4,12 @@
   "text": "Pourquoi l’avoir fait nommer alors ?…",
   "url": "https://x.com/f_philippot/status/2110445179606040703",
   "publishedAt": "2026-10-14T18:58:35.000Z",
-  "observedAt": "2026-12-07T19:53:29.202Z",
+  "observedAt": "2026-12-16T02:30:08.701Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 28343,
-    "likes": 2563,
+    "views": 28348,
+    "likes": 2562,
     "reposts": 640,
     "replies": 159,
     "quotes": 17,
@@ -989,6 +989,17 @@
       "metrics": {
         "views": 28343,
         "likes": 2563,
+        "reposts": 640,
+        "replies": 159,
+        "quotes": 17,
+        "bookmarks": 16
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:30:08.701Z",
+      "metrics": {
+        "views": 28348,
+        "likes": 2562,
         "reposts": 640,
         "replies": 159,
         "quotes": 17,

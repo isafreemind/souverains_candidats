@@ -1,0 +1,37 @@
+{
+  "id": "2132933535753506994",
+  "handle": "dupontaignan",
+  "text": "Nous sommes un pays esclave des décisions des autres.",
+  "url": "https://x.com/dupontaignan/status/2132933535753506994",
+  "publishedAt": "2026-12-15T20:19:17.000Z",
+  "observedAt": "2026-12-16T02:31:09.742Z",
+  "firstSeenAt": "2026-12-16T02:31:09.742Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 4656,
+    "likes": 185,
+    "reposts": 79,
+    "replies": 7,
+    "quotes": 2,
+    "bookmarks": 3
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-16T02:31:09.742Z",
+      "metrics": {
+        "views": 4656,
+        "likes": 185,
+        "reposts": 79,
+        "replies": 7,
+        "quotes": 2,
+        "bookmarks": 3
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-16T02:31:09.742Z",
+      "text": "Nous sommes un pays esclave des décisions des autres."
+    }
+  ]
+}

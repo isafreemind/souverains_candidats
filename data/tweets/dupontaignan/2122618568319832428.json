@@ -4,16 +4,16 @@
   "text": "Aucune banque ne me prête pour faire campagne, car je ne suis pas dans le système.\nJe lance un appel aux Français qui souhaitent voir une candidature différente et libre pour me soutenir !",
   "url": "https://x.com/dupontaignan/status/2122618568319832428",
   "publishedAt": "2026-11-17T09:11:17.000Z",
-  "observedAt": "2026-12-07T19:54:14.969Z",
+  "observedAt": "2026-12-16T02:31:32.274Z",
   "firstSeenAt": "2026-11-17T16:13:20.533Z",
   "isQuote": false,
   "metrics": {
-    "views": 32822,
-    "likes": 1049,
+    "views": 32869,
+    "likes": 1048,
     "reposts": 413,
     "replies": 100,
     "quotes": 12,
-    "bookmarks": 29
+    "bookmarks": 28
   },
   "observations": [
     {
@@ -322,6 +322,17 @@
         "replies": 100,
         "quotes": 12,
         "bookmarks": 29
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:31:32.274Z",
+      "metrics": {
+        "views": 32869,
+        "likes": 1048,
+        "reposts": 413,
+        "replies": 100,
+        "quotes": 12,
+        "bookmarks": 28
       }
     }
   ],

@@ -1,0 +1,37 @@
+{
+  "id": "2132151191299629233",
+  "handle": "f_philippot",
+  "text": "Mais qu’il arrête ! Il part dans quelques semaines, qu’il ne fasse surtout plus RIEN.\n\nRien ! Et dehors !",
+  "url": "https://x.com/f_philippot/status/2132151191299629233",
+  "publishedAt": "2026-12-13T16:30:32.000Z",
+  "observedAt": "2026-12-16T02:29:05.814Z",
+  "firstSeenAt": "2026-12-16T02:29:05.814Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 18844,
+    "likes": 1058,
+    "reposts": 264,
+    "replies": 27,
+    "quotes": 3,
+    "bookmarks": 14
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-16T02:29:05.814Z",
+      "metrics": {
+        "views": 18844,
+        "likes": 1058,
+        "reposts": 264,
+        "replies": 27,
+        "quotes": 3,
+        "bookmarks": 14
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-16T02:29:05.814Z",
+      "text": "Mais qu’il arrête ! Il part dans quelques semaines, qu’il ne fasse surtout plus RIEN.\n\nRien ! Et dehors !"
+    }
+  ]
+}

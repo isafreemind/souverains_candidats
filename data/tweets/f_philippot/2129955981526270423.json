@@ -4,16 +4,16 @@
   "text": "Coloriage en CE2…\n\nNon aux vitraux Brigitte&Macron !",
   "url": "https://x.com/f_philippot/status/2129955981526270423",
   "publishedAt": "2026-12-07T15:07:33.000Z",
-  "observedAt": "2026-12-07T19:52:54.581Z",
+  "observedAt": "2026-12-16T02:29:13.557Z",
   "firstSeenAt": "2026-12-07T19:52:54.581Z",
   "isQuote": false,
   "metrics": {
-    "views": 12087,
-    "likes": 1168,
-    "reposts": 296,
-    "replies": 144,
-    "quotes": 9,
-    "bookmarks": 17
+    "views": 24949,
+    "likes": 2748,
+    "reposts": 695,
+    "replies": 274,
+    "quotes": 19,
+    "bookmarks": 27
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 144,
         "quotes": 9,
         "bookmarks": 17
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:29:13.557Z",
+      "metrics": {
+        "views": 24949,
+        "likes": 2748,
+        "reposts": 695,
+        "replies": 274,
+        "quotes": 19,
+        "bookmarks": 27
       }
     }
   ],

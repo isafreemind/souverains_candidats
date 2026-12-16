@@ -1,0 +1,37 @@
+{
+  "id": "2132955846837432755",
+  "handle": "dupontaignan",
+  "text": "Je suis un élu de banlieue, je vois ce qui ce passe. l'État est complètement absent.",
+  "url": "https://x.com/dupontaignan/status/2132955846837432755",
+  "publishedAt": "2026-12-15T21:47:56.000Z",
+  "observedAt": "2026-12-16T02:31:08.001Z",
+  "firstSeenAt": "2026-12-16T02:31:08.001Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 1558,
+    "likes": 68,
+    "reposts": 35,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-16T02:31:08.001Z",
+      "metrics": {
+        "views": 1558,
+        "likes": 68,
+        "reposts": 35,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-16T02:31:08.001Z",
+      "text": "Je suis un élu de banlieue, je vois ce qui ce passe. l'État est complètement absent."
+    }
+  ]
+}

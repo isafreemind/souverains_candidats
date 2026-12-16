@@ -4,16 +4,16 @@
   "text": "Bah alors je pensais qu’il ne fallait pas faire d’ingérence ???\n\nAllo VIGINUM ? \nAllo Jean-Noël Barrot ?",
   "url": "https://x.com/f_philippot/status/2130002382926877114",
   "publishedAt": "2026-12-07T18:11:56.000Z",
-  "observedAt": "2026-12-07T19:52:54.581Z",
+  "observedAt": "2026-12-16T02:29:13.557Z",
   "firstSeenAt": "2026-12-07T19:52:54.581Z",
   "isQuote": true,
   "metrics": {
-    "views": 5444,
-    "likes": 408,
-    "reposts": 120,
-    "replies": 18,
-    "quotes": 0,
-    "bookmarks": 6
+    "views": 21195,
+    "likes": 2250,
+    "reposts": 622,
+    "replies": 37,
+    "quotes": 2,
+    "bookmarks": 28
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 18,
         "quotes": 0,
         "bookmarks": 6
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:29:13.557Z",
+      "metrics": {
+        "views": 21195,
+        "likes": 2250,
+        "reposts": 622,
+        "replies": 37,
+        "quotes": 2,
+        "bookmarks": 28
       }
     }
   ],

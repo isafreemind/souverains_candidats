@@ -4,11 +4,11 @@
   "text": "Le programme de Jean-Luc Mélenchon est un catalogue de promesses du Père noël.",
   "url": "https://x.com/dupontaignan/status/2119509095753359518",
   "publishedAt": "2026-11-08T19:15:21.000Z",
-  "observedAt": "2026-12-07T19:54:19.838Z",
+  "observedAt": "2026-12-16T02:31:38.704Z",
   "firstSeenAt": "2026-11-08T22:16:00.826Z",
   "isQuote": false,
   "metrics": {
-    "views": 5622,
+    "views": 5624,
     "likes": 209,
     "reposts": 51,
     "replies": 18,
@@ -504,6 +504,17 @@
       "observedAt": "2026-12-07T19:54:19.838Z",
       "metrics": {
         "views": 5622,
+        "likes": 209,
+        "reposts": 51,
+        "replies": 18,
+        "quotes": 1,
+        "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:31:38.704Z",
+      "metrics": {
+        "views": 5624,
         "likes": 209,
         "reposts": 51,
         "replies": 18,

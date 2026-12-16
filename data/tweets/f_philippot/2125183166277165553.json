@@ -4,16 +4,16 @@
   "text": "Quelle monstruosité !\n\n« Le Sénat vient de VOTER un amendement qui soumet INTÉGRALEMENT à L’IMPÔT sur le revenu les indemnités journalières versées pour les affections de longue durée (ALD), comme le cancer ou le diabète ! »",
   "url": "https://x.com/f_philippot/status/2125183166277165553",
   "publishedAt": "2026-11-24T11:02:05.000Z",
-  "observedAt": "2026-12-07T19:53:04.350Z",
+  "observedAt": "2026-12-16T02:29:29.281Z",
   "firstSeenAt": "2026-11-24T17:56:18.462Z",
   "isQuote": true,
   "metrics": {
-    "views": 36602,
-    "likes": 1243,
+    "views": 36665,
+    "likes": 1244,
     "reposts": 612,
     "replies": 92,
     "quotes": 11,
-    "bookmarks": 33
+    "bookmarks": 32
   },
   "observations": [
     {
@@ -179,6 +179,17 @@
         "replies": 92,
         "quotes": 11,
         "bookmarks": 33
+      }
+    },
+    {
+      "observedAt": "2026-12-16T02:29:29.281Z",
+      "metrics": {
+        "views": 36665,
+        "likes": 1244,
+        "reposts": 612,
+        "replies": 92,
+        "quotes": 11,
+        "bookmarks": 32
       }
     }
   ],
