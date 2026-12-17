@@ -4,11 +4,11 @@
   "text": "Les pompiers en lutte chantent la Marseillaise : ils ne lâcheront rien ! 🇫🇷\n\nVIDÉO ⤵️",
   "url": "https://x.com/f_philippot/status/2104983651364565221",
   "publishedAt": "2026-09-29T17:16:25.000Z",
-  "observedAt": "2026-12-16T02:30:21.234Z",
+  "observedAt": "2026-12-17T00:20:16.840Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 22453,
+    "views": 22454,
     "likes": 2423,
     "reposts": 681,
     "replies": 42,
@@ -999,6 +999,17 @@
       "observedAt": "2026-12-16T02:30:21.234Z",
       "metrics": {
         "views": 22453,
+        "likes": 2423,
+        "reposts": 681,
+        "replies": 42,
+        "quotes": 12,
+        "bookmarks": 19
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:20:16.840Z",
+      "metrics": {
+        "views": 22454,
         "likes": 2423,
         "reposts": 681,
         "replies": 42,

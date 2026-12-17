@@ -4,7 +4,7 @@
   "text": "Bah voyons !\n\nDécidément on avait vu juste sur tout !",
   "url": "https://x.com/f_philippot/status/2111836249895940154",
   "publishedAt": "2026-10-18T15:06:12.000Z",
-  "observedAt": "2026-12-16T02:30:03.169Z",
+  "observedAt": "2026-12-17T00:20:06.352Z",
   "firstSeenAt": "2026-10-18T20:53:19.232Z",
   "isQuote": true,
   "metrics": {
@@ -931,6 +931,17 @@
     },
     {
       "observedAt": "2026-12-16T02:30:03.169Z",
+      "metrics": {
+        "views": 17973,
+        "likes": 916,
+        "reposts": 299,
+        "replies": 24,
+        "quotes": 1,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:20:06.352Z",
       "metrics": {
         "views": 17973,
         "likes": 916,

@@ -4,12 +4,12 @@
   "text": "Macron a parlé…pour ne rien dire !\n\nRien !",
   "url": "https://x.com/f_philippot/status/2111882585370702251",
   "publishedAt": "2026-10-18T18:10:19.000Z",
-  "observedAt": "2026-12-16T02:30:03.169Z",
+  "observedAt": "2026-12-17T00:20:06.352Z",
   "firstSeenAt": "2026-10-18T20:53:19.232Z",
   "isQuote": false,
   "metrics": {
     "views": 39246,
-    "likes": 4430,
+    "likes": 4432,
     "reposts": 478,
     "replies": 229,
     "quotes": 12,
@@ -934,6 +934,17 @@
       "metrics": {
         "views": 39246,
         "likes": 4430,
+        "reposts": 478,
+        "replies": 229,
+        "quotes": 12,
+        "bookmarks": 17
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:20:06.352Z",
+      "metrics": {
+        "views": 39246,
+        "likes": 4432,
         "reposts": 478,
         "replies": 229,
         "quotes": 12,

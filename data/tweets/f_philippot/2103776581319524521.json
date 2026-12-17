@@ -4,7 +4,7 @@
   "text": "Bravo !",
   "url": "https://x.com/f_philippot/status/2103776581319524521",
   "publishedAt": "2026-09-26T09:19:57.000Z",
-  "observedAt": "2026-12-16T02:30:22.998Z",
+  "observedAt": "2026-12-17T00:20:17.892Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
@@ -997,6 +997,17 @@
     },
     {
       "observedAt": "2026-12-16T02:30:22.998Z",
+      "metrics": {
+        "views": 94549,
+        "likes": 3024,
+        "reposts": 975,
+        "replies": 58,
+        "quotes": 8,
+        "bookmarks": 103
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:20:17.892Z",
       "metrics": {
         "views": 94549,
         "likes": 3024,

@@ -4,11 +4,11 @@
   "text": "STOP 🛑 \n\nLIBERTÉ !",
   "url": "https://x.com/f_philippot/status/2117285239827435676",
   "publishedAt": "2026-11-02T15:58:33.000Z",
-  "observedAt": "2026-12-16T02:29:47.682Z",
+  "observedAt": "2026-12-17T00:19:57.856Z",
   "firstSeenAt": "2026-11-02T16:12:57.659Z",
   "isQuote": false,
   "metrics": {
-    "views": 17166,
+    "views": 17167,
     "likes": 782,
     "reposts": 356,
     "replies": 59,
@@ -636,6 +636,17 @@
       "observedAt": "2026-12-16T02:29:47.682Z",
       "metrics": {
         "views": 17166,
+        "likes": 782,
+        "reposts": 356,
+        "replies": 59,
+        "quotes": 11,
+        "bookmarks": 16
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:19:57.856Z",
+      "metrics": {
+        "views": 17167,
         "likes": 782,
         "reposts": 356,
         "replies": 59,

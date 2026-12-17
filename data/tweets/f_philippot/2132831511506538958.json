@@ -4,16 +4,16 @@
   "text": "Zelensky vient maintenant CHAQUE SEMAINE à l’Élysée !\nIl y aura bientôt sa propre chambre…\n\nChercher un chèque et des armes.\n\nJusqu’à quand les Français, eux saignés à blanc, vont-ils accepter ?",
   "url": "https://x.com/f_philippot/status/2132831511506538958",
   "publishedAt": "2026-12-15T13:33:53.000Z",
-  "observedAt": "2026-12-16T02:29:04.075Z",
+  "observedAt": "2026-12-17T00:19:35.544Z",
   "firstSeenAt": "2026-12-16T02:29:04.075Z",
   "isQuote": true,
   "metrics": {
-    "views": 15795,
-    "likes": 1485,
-    "reposts": 582,
-    "replies": 119,
-    "quotes": 11,
-    "bookmarks": 16
+    "views": 23172,
+    "likes": 2443,
+    "reposts": 945,
+    "replies": 200,
+    "quotes": 27,
+    "bookmarks": 24
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 119,
         "quotes": 11,
         "bookmarks": 16
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:19:35.544Z",
+      "metrics": {
+        "views": 23172,
+        "likes": 2443,
+        "reposts": 945,
+        "replies": 200,
+        "quotes": 27,
+        "bookmarks": 24
       }
     }
   ],

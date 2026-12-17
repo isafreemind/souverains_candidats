@@ -4,13 +4,13 @@
   "text": "Sortons de l’OTAN 🇫🇷",
   "url": "https://x.com/f_philippot/status/2131800118080786511",
   "publishedAt": "2026-12-12T17:15:29.000Z",
-  "observedAt": "2026-12-16T02:29:05.814Z",
+  "observedAt": "2026-12-17T00:19:36.804Z",
   "firstSeenAt": "2026-12-16T02:29:05.814Z",
   "isQuote": false,
   "metrics": {
-    "views": 18546,
-    "likes": 1961,
-    "reposts": 534,
+    "views": 18628,
+    "likes": 1963,
+    "reposts": 536,
     "replies": 56,
     "quotes": 12,
     "bookmarks": 10
@@ -22,6 +22,17 @@
         "views": 18546,
         "likes": 1961,
         "reposts": 534,
+        "replies": 56,
+        "quotes": 12,
+        "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:19:36.804Z",
+      "metrics": {
+        "views": 18628,
+        "likes": 1963,
+        "reposts": 536,
         "replies": 56,
         "quotes": 12,
         "bookmarks": 10

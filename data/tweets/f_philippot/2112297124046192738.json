@@ -4,11 +4,11 @@
   "text": "Il a raison pour le coup : passez à autre chose, on s’en contrefout de vos histoires, de vos mythes.\nVive la France !",
   "url": "https://x.com/f_philippot/status/2112297124046192738",
   "publishedAt": "2026-10-19T21:37:33.000Z",
-  "observedAt": "2026-12-16T02:30:03.169Z",
+  "observedAt": "2026-12-17T00:20:05.333Z",
   "firstSeenAt": "2026-10-19T22:27:34.782Z",
   "isQuote": true,
   "metrics": {
-    "views": 131351,
+    "views": 131355,
     "likes": 3334,
     "reposts": 486,
     "replies": 731,
@@ -911,6 +911,17 @@
       "observedAt": "2026-12-16T02:30:03.169Z",
       "metrics": {
         "views": 131351,
+        "likes": 3334,
+        "reposts": 486,
+        "replies": 731,
+        "quotes": 94,
+        "bookmarks": 110
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:20:05.333Z",
+      "metrics": {
+        "views": 131355,
         "likes": 3334,
         "reposts": 486,
         "replies": 731,

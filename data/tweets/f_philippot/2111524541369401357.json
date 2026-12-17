@@ -4,11 +4,11 @@
   "text": "Avec vos copains, avec tous les fossoyeurs de la France, vous êtes le responsable de ce chaos.\n\nPartez. \nTous.",
   "url": "https://x.com/f_philippot/status/2111524541369401357",
   "publishedAt": "2026-10-17T18:27:35.000Z",
-  "observedAt": "2026-12-16T02:30:04.913Z",
+  "observedAt": "2026-12-17T00:20:07.440Z",
   "firstSeenAt": "2026-10-17T20:42:58.047Z",
   "isQuote": true,
   "metrics": {
-    "views": 22932,
+    "views": 22933,
     "likes": 1750,
     "reposts": 323,
     "replies": 46,
@@ -955,6 +955,17 @@
       "observedAt": "2026-12-16T02:30:04.913Z",
       "metrics": {
         "views": 22932,
+        "likes": 1750,
+        "reposts": 323,
+        "replies": 46,
+        "quotes": 4,
+        "bookmarks": 14
+      }
+    },
+    {
+      "observedAt": "2026-12-17T00:20:07.440Z",
+      "metrics": {
+        "views": 22933,
         "likes": 1750,
         "reposts": 323,
         "replies": 46,
