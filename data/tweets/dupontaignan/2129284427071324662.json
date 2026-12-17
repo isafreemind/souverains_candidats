@@ -4,11 +4,11 @@
   "text": "Suivez vos convictions, rejoignez-moi ! \nJe suis candidat pour rendre à la France son INDÉPENDANCE et aux Français leur LIBERTÉ.",
   "url": "https://x.com/dupontaignan/status/2129284427071324662",
   "publishedAt": "2026-12-05T18:39:02.000Z",
-  "observedAt": "2026-12-17T13:25:18.535Z",
+  "observedAt": "2026-12-17T22:16:21.148Z",
   "firstSeenAt": "2026-12-06T15:49:03.065Z",
   "isQuote": true,
   "metrics": {
-    "views": 13038,
+    "views": 13043,
     "likes": 311,
     "reposts": 82,
     "replies": 87,
@@ -64,6 +64,17 @@
       "observedAt": "2026-12-17T13:25:18.535Z",
       "metrics": {
         "views": 13038,
+        "likes": 311,
+        "reposts": 82,
+        "replies": 87,
+        "quotes": 7,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:21.148Z",
+      "metrics": {
+        "views": 13043,
         "likes": 311,
         "reposts": 82,
         "replies": 87,

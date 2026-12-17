@@ -4,13 +4,13 @@
   "text": "Je suis candidat pour dire aux Français qu'on peut y arriver, qu'on n'est pas du tout foutus !",
   "url": "https://x.com/dupontaignan/status/2132941984557879535",
   "publishedAt": "2026-12-15T20:52:51.000Z",
-  "observedAt": "2026-12-17T13:25:13.676Z",
+  "observedAt": "2026-12-17T22:16:11.099Z",
   "firstSeenAt": "2026-12-16T02:31:09.742Z",
   "isQuote": false,
   "metrics": {
-    "views": 9227,
-    "likes": 443,
-    "reposts": 156,
+    "views": 9385,
+    "likes": 459,
+    "reposts": 161,
     "replies": 18,
     "quotes": 5,
     "bookmarks": 5
@@ -33,6 +33,17 @@
         "views": 9227,
         "likes": 443,
         "reposts": 156,
+        "replies": 18,
+        "quotes": 5,
+        "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:11.099Z",
+      "metrics": {
+        "views": 9385,
+        "likes": 459,
+        "reposts": 161,
         "replies": 18,
         "quotes": 5,
         "bookmarks": 5

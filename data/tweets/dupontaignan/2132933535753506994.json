@@ -4,13 +4,13 @@
   "text": "Nous sommes un pays esclave des décisions des autres.",
   "url": "https://x.com/dupontaignan/status/2132933535753506994",
   "publishedAt": "2026-12-15T20:19:17.000Z",
-  "observedAt": "2026-12-17T13:25:13.676Z",
+  "observedAt": "2026-12-17T22:16:11.099Z",
   "firstSeenAt": "2026-12-16T02:31:09.742Z",
   "isQuote": false,
   "metrics": {
-    "views": 12340,
-    "likes": 372,
-    "reposts": 153,
+    "views": 12630,
+    "likes": 376,
+    "reposts": 154,
     "replies": 11,
     "quotes": 4,
     "bookmarks": 3
@@ -33,6 +33,17 @@
         "views": 12340,
         "likes": 372,
         "reposts": 153,
+        "replies": 11,
+        "quotes": 4,
+        "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:11.099Z",
+      "metrics": {
+        "views": 12630,
+        "likes": 376,
+        "reposts": 154,
         "replies": 11,
         "quotes": 4,
         "bookmarks": 3

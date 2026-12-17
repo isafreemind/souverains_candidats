@@ -4,16 +4,16 @@
   "text": "Combien cette réunion va-t-elle encore coûter au contribuable français ?\n\nAttention, ce projet commun de défense antimissile ne doit pas être à la charge de la France !",
   "url": "https://x.com/dupontaignan/status/2133271957021872265",
   "publishedAt": "2026-12-16T18:44:03.000Z",
-  "observedAt": "2026-12-17T13:25:10.929Z",
+  "observedAt": "2026-12-17T22:16:06.116Z",
   "firstSeenAt": "2026-12-17T13:25:10.929Z",
   "isQuote": false,
   "metrics": {
-    "views": 6261,
-    "likes": 331,
-    "reposts": 124,
-    "replies": 66,
-    "quotes": 6,
-    "bookmarks": 0
+    "views": 7193,
+    "likes": 368,
+    "reposts": 136,
+    "replies": 77,
+    "quotes": 7,
+    "bookmarks": 1
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 66,
         "quotes": 6,
         "bookmarks": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:06.116Z",
+      "metrics": {
+        "views": 7193,
+        "likes": 368,
+        "reposts": 136,
+        "replies": 77,
+        "quotes": 7,
+        "bookmarks": 1
       }
     }
   ],

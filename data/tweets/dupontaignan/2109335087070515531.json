@@ -4,13 +4,13 @@
   "text": "Un bon dessin vaut mieux qu’un long discours !",
   "url": "https://x.com/dupontaignan/status/2109335087070515531",
   "publishedAt": "2026-10-11T17:27:28.000Z",
-  "observedAt": "2026-12-17T13:25:48.063Z",
+  "observedAt": "2026-12-17T22:17:07.745Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 64095,
+    "views": 64096,
     "likes": 5863,
-    "reposts": 1979,
+    "reposts": 1978,
     "replies": 143,
     "quotes": 30,
     "bookmarks": 115
@@ -1045,6 +1045,17 @@
         "views": 64095,
         "likes": 5863,
         "reposts": 1979,
+        "replies": 143,
+        "quotes": 30,
+        "bookmarks": 115
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:17:07.745Z",
+      "metrics": {
+        "views": 64096,
+        "likes": 5863,
+        "reposts": 1978,
         "replies": 143,
         "quotes": 30,
         "bookmarks": 115

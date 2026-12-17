@@ -4,11 +4,11 @@
   "text": "OÙ EST LA FRANCE ?!",
   "url": "https://x.com/dupontaignan/status/2123052506179678272",
   "publishedAt": "2026-11-18T13:55:36.000Z",
-  "observedAt": "2026-12-17T13:25:27.641Z",
+  "observedAt": "2026-12-17T22:16:39.528Z",
   "firstSeenAt": "2026-11-18T15:50:37.751Z",
   "isQuote": false,
   "metrics": {
-    "views": 35531,
+    "views": 35533,
     "likes": 882,
     "reposts": 166,
     "replies": 323,
@@ -317,6 +317,17 @@
       "observedAt": "2026-12-17T13:25:27.641Z",
       "metrics": {
         "views": 35531,
+        "likes": 882,
+        "reposts": 166,
+        "replies": 323,
+        "quotes": 18,
+        "bookmarks": 19
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:39.528Z",
+      "metrics": {
+        "views": 35533,
         "likes": 882,
         "reposts": 166,
         "replies": 323,

@@ -4,13 +4,13 @@
   "text": "Je suis un élu de banlieue, je vois ce qui ce passe. l'État est complètement absent.",
   "url": "https://x.com/dupontaignan/status/2132955846837432755",
   "publishedAt": "2026-12-15T21:47:56.000Z",
-  "observedAt": "2026-12-17T13:25:11.844Z",
+  "observedAt": "2026-12-17T22:16:08.480Z",
   "firstSeenAt": "2026-12-16T02:31:08.001Z",
   "isQuote": false,
   "metrics": {
-    "views": 3045,
-    "likes": 179,
-    "reposts": 73,
+    "views": 3100,
+    "likes": 186,
+    "reposts": 76,
     "replies": 5,
     "quotes": 0,
     "bookmarks": 2
@@ -33,6 +33,17 @@
         "views": 3045,
         "likes": 179,
         "reposts": 73,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:08.480Z",
+      "metrics": {
+        "views": 3100,
+        "likes": 186,
+        "reposts": 76,
         "replies": 5,
         "quotes": 0,
         "bookmarks": 2

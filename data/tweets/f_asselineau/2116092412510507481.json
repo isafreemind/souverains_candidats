@@ -4,16 +4,16 @@
   "text": "⚠️ Je suis invité par André Bercoff\nce Vendredi 30 octobre 2026\n de 12h00 à 13h00 sur SUD-RADIO.",
   "url": "https://x.com/f_asselineau/status/2116092412510507481",
   "publishedAt": "2026-10-30T08:58:40.000Z",
-  "observedAt": "2026-12-17T13:23:46.561Z",
+  "observedAt": "2026-12-17T22:14:41.146Z",
   "firstSeenAt": "2026-10-30T13:07:26.214Z",
   "isQuote": true,
   "metrics": {
-    "views": 12374,
-    "likes": 675,
+    "views": 12376,
+    "likes": 676,
     "reposts": 209,
     "replies": 34,
     "quotes": 7,
-    "bookmarks": 8
+    "bookmarks": 9
   },
   "observations": [
     {
@@ -740,6 +740,17 @@
         "replies": 34,
         "quotes": 7,
         "bookmarks": 8
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:14:41.146Z",
+      "metrics": {
+        "views": 12376,
+        "likes": 676,
+        "reposts": 209,
+        "replies": 34,
+        "quotes": 7,
+        "bookmarks": 9
       }
     }
   ],

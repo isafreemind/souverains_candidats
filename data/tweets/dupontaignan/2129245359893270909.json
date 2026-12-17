@@ -4,11 +4,11 @@
   "text": "Venez nombreux au marché de Noël de Yerres ! Une grande roue pour prendre un peu de hauteur…..",
   "url": "https://x.com/dupontaignan/status/2129245359893270909",
   "publishedAt": "2026-12-05T16:03:47.000Z",
-  "observedAt": "2026-12-17T13:25:18.535Z",
+  "observedAt": "2026-12-17T22:16:21.148Z",
   "firstSeenAt": "2026-12-06T15:49:03.065Z",
   "isQuote": false,
   "metrics": {
-    "views": 6784,
+    "views": 6787,
     "likes": 372,
     "reposts": 90,
     "replies": 23,
@@ -64,6 +64,17 @@
       "observedAt": "2026-12-17T13:25:18.535Z",
       "metrics": {
         "views": 6784,
+        "likes": 372,
+        "reposts": 90,
+        "replies": 23,
+        "quotes": 0,
+        "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:21.148Z",
+      "metrics": {
+        "views": 6787,
         "likes": 372,
         "reposts": 90,
         "replies": 23,

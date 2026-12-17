@@ -4,13 +4,13 @@
   "text": "N’ayez pas peur. \nLa peur et l’immobilisme amènent au destin de la Grèce.",
   "url": "https://x.com/dupontaignan/status/2132961934538326345",
   "publishedAt": "2026-12-15T22:12:08.000Z",
-  "observedAt": "2026-12-17T13:25:10.929Z",
+  "observedAt": "2026-12-17T22:16:08.480Z",
   "firstSeenAt": "2026-12-16T02:31:08.001Z",
   "isQuote": false,
   "metrics": {
-    "views": 3080,
-    "likes": 157,
-    "reposts": 55,
+    "views": 3141,
+    "likes": 162,
+    "reposts": 56,
     "replies": 4,
     "quotes": 2,
     "bookmarks": 1
@@ -33,6 +33,17 @@
         "views": 3080,
         "likes": 157,
         "reposts": 55,
+        "replies": 4,
+        "quotes": 2,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:08.480Z",
+      "metrics": {
+        "views": 3141,
+        "likes": 162,
+        "reposts": 56,
         "replies": 4,
         "quotes": 2,
         "bookmarks": 1

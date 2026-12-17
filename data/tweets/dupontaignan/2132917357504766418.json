@@ -4,11 +4,11 @@
   "text": "📺 Retrouvez-moi ce soir dans l'émission \"Objectif Elysée 2027\", sur @Cnews et @Europe1, au micro de @LaurenceFerrari🎙️",
   "url": "https://x.com/dupontaignan/status/2132917357504766418",
   "publishedAt": "2026-12-15T19:15:00.000Z",
-  "observedAt": "2026-12-17T13:25:13.676Z",
+  "observedAt": "2026-12-17T22:16:13.499Z",
   "firstSeenAt": "2026-12-16T02:31:09.742Z",
   "isQuote": false,
   "metrics": {
-    "views": 2884,
+    "views": 2909,
     "likes": 62,
     "reposts": 28,
     "replies": 8,
@@ -31,6 +31,17 @@
       "observedAt": "2026-12-17T13:25:13.676Z",
       "metrics": {
         "views": 2884,
+        "likes": 62,
+        "reposts": 28,
+        "replies": 8,
+        "quotes": 1,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:16:13.499Z",
+      "metrics": {
+        "views": 2909,
         "likes": 62,
         "reposts": 28,
         "replies": 8,

@@ -4,11 +4,11 @@
   "text": "François Asselineau répond à vos questions en direct n°134 https://x.com/i/broadcasts/2NgNNJvERdWgaj",
   "url": "https://x.com/f_asselineau/status/2120597355279880330",
   "publishedAt": "2026-11-11T19:19:42.000Z",
-  "observedAt": "2026-12-17T13:23:43.019Z",
+  "observedAt": "2026-12-17T22:14:25.081Z",
   "firstSeenAt": "2026-11-12T00:49:23.850Z",
   "isQuote": false,
   "metrics": {
-    "views": 16550,
+    "views": 16551,
     "likes": 497,
     "reposts": 153,
     "replies": 17,
@@ -229,6 +229,17 @@
       "observedAt": "2026-12-17T13:23:43.019Z",
       "metrics": {
         "views": 16550,
+        "likes": 497,
+        "reposts": 153,
+        "replies": 17,
+        "quotes": 5,
+        "bookmarks": 15
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:14:25.081Z",
+      "metrics": {
+        "views": 16551,
         "likes": 497,
         "reposts": 153,
         "replies": 17,

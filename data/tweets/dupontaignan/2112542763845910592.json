@@ -4,12 +4,12 @@
   "text": "Le piège macroniste se referme : après avoir laissé faire les pilleurs semer le chaos, il s’attaque à la liberté d’expression.",
   "url": "https://x.com/dupontaignan/status/2112542763845910592",
   "publishedAt": "2026-10-20T13:53:38.000Z",
-  "observedAt": "2026-12-17T13:25:43.763Z",
+  "observedAt": "2026-12-17T22:17:02.609Z",
   "firstSeenAt": "2026-10-20T21:45:14.389Z",
   "isQuote": true,
   "metrics": {
     "views": 12218,
-    "likes": 1392,
+    "likes": 1391,
     "reposts": 457,
     "replies": 27,
     "quotes": 2,
@@ -934,6 +934,17 @@
       "metrics": {
         "views": 12218,
         "likes": 1392,
+        "reposts": 457,
+        "replies": 27,
+        "quotes": 2,
+        "bookmarks": 9
+      }
+    },
+    {
+      "observedAt": "2026-12-17T22:17:02.609Z",
+      "metrics": {
+        "views": 12218,
+        "likes": 1391,
         "reposts": 457,
         "replies": 27,
         "quotes": 2,
