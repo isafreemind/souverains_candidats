@@ -4,16 +4,16 @@
   "text": "Osez reprendre votre liberté, n'écoutez pas ceux qui nous ont menés vers la ruine.",
   "url": "https://x.com/dupontaignan/status/2132950672241041692",
   "publishedAt": "2026-12-15T21:27:23.000Z",
-  "observedAt": "2026-12-16T02:31:08.001Z",
+  "observedAt": "2026-12-17T13:25:11.844Z",
   "firstSeenAt": "2026-12-16T02:31:08.001Z",
   "isQuote": false,
   "metrics": {
-    "views": 3248,
-    "likes": 72,
-    "reposts": 31,
-    "replies": 4,
-    "quotes": 1,
-    "bookmarks": 2
+    "views": 9085,
+    "likes": 174,
+    "reposts": 69,
+    "replies": 6,
+    "quotes": 3,
+    "bookmarks": 3
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 4,
         "quotes": 1,
         "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:11.844Z",
+      "metrics": {
+        "views": 9085,
+        "likes": 174,
+        "reposts": 69,
+        "replies": 6,
+        "quotes": 3,
+        "bookmarks": 3
       }
     }
   ],

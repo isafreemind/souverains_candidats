@@ -4,12 +4,12 @@
   "text": "Enfin la VÉRITÉ est dite haut et fort !",
   "url": "https://x.com/dupontaignan/status/2108990907496169481",
   "publishedAt": "2026-10-10T18:39:50.000Z",
-  "observedAt": "2026-12-16T02:31:55.153Z",
+  "observedAt": "2026-12-17T13:25:48.063Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 48642,
-    "likes": 5479,
+    "views": 48643,
+    "likes": 5477,
     "reposts": 1547,
     "replies": 578,
     "quotes": 61,
@@ -1033,6 +1033,17 @@
       "metrics": {
         "views": 48642,
         "likes": 5479,
+        "reposts": 1547,
+        "replies": 578,
+        "quotes": 61,
+        "bookmarks": 72
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:48.063Z",
+      "metrics": {
+        "views": 48643,
+        "likes": 5477,
         "reposts": 1547,
         "replies": 578,
         "quotes": 61,

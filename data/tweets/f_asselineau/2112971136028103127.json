@@ -4,16 +4,16 @@
   "text": "Direct n°131- François Asselineau répond à vos questions https://x.com/i/broadcasts/1mxPaZoVPXEKN",
   "url": "https://x.com/f_asselineau/status/2112971136028103127",
   "publishedAt": "2026-10-21T18:15:50.000Z",
-  "observedAt": "2026-12-16T02:28:25.294Z",
+  "observedAt": "2026-12-17T13:23:49.194Z",
   "firstSeenAt": "2026-10-21T21:48:27.170Z",
   "isQuote": false,
   "metrics": {
     "views": 16766,
-    "likes": 540,
+    "likes": 539,
     "reposts": 195,
     "replies": 24,
     "quotes": 10,
-    "bookmarks": 11
+    "bookmarks": 10
   },
   "observations": [
     {
@@ -685,6 +685,17 @@
         "replies": 24,
         "quotes": 10,
         "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:23:49.194Z",
+      "metrics": {
+        "views": 16766,
+        "likes": 539,
+        "reposts": 195,
+        "replies": 24,
+        "quotes": 10,
+        "bookmarks": 10
       }
     }
   ],

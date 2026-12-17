@@ -4,16 +4,16 @@
   "text": "Je propose 100 milliards d'euros d'économies, sans les faire peser sur les français.",
   "url": "https://x.com/dupontaignan/status/2132958040093860110",
   "publishedAt": "2026-12-15T21:56:39.000Z",
-  "observedAt": "2026-12-16T02:31:08.001Z",
+  "observedAt": "2026-12-17T13:25:11.844Z",
   "firstSeenAt": "2026-12-16T02:31:08.001Z",
   "isQuote": false,
   "metrics": {
-    "views": 1835,
-    "likes": 62,
-    "reposts": 30,
-    "replies": 2,
-    "quotes": 1,
-    "bookmarks": 2
+    "views": 8140,
+    "likes": 295,
+    "reposts": 121,
+    "replies": 18,
+    "quotes": 2,
+    "bookmarks": 5
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 2,
         "quotes": 1,
         "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:11.844Z",
+      "metrics": {
+        "views": 8140,
+        "likes": 295,
+        "reposts": 121,
+        "replies": 18,
+        "quotes": 2,
+        "bookmarks": 5
       }
     }
   ],

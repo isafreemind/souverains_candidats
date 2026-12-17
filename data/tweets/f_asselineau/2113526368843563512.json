@@ -4,16 +4,16 @@
   "text": "C’est maintenant, je suis actuellement l'invité de Nicolas Vidal dans la Matinale de Tocsin. \n\nhttps://www.youtube.com/live/J2RDxAAOicw",
   "url": "https://x.com/f_asselineau/status/2113526368843563512",
   "publishedAt": "2026-10-23T07:02:08.000Z",
-  "observedAt": "2026-12-16T02:28:25.294Z",
+  "observedAt": "2026-12-17T13:23:49.194Z",
   "firstSeenAt": "2026-10-23T11:48:02.230Z",
   "isQuote": false,
   "metrics": {
     "views": 16831,
-    "likes": 573,
+    "likes": 572,
     "reposts": 187,
     "replies": 9,
     "quotes": 3,
-    "bookmarks": 7
+    "bookmarks": 6
   },
   "observations": [
     {
@@ -872,6 +872,17 @@
         "replies": 9,
         "quotes": 3,
         "bookmarks": 7
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:23:49.194Z",
+      "metrics": {
+        "views": 16831,
+        "likes": 572,
+        "reposts": 187,
+        "replies": 9,
+        "quotes": 3,
+        "bookmarks": 6
       }
     }
   ],

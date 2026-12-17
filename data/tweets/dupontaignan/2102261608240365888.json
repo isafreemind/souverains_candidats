@@ -4,12 +4,12 @@
   "text": "Racket fiscal sur les carburants, et maintenant pénurie. URGENCE D’AGIR !",
   "url": "https://x.com/dupontaignan/status/2102261608240365888",
   "publishedAt": "2026-09-22T05:00:00.000Z",
-  "observedAt": "2026-12-16T02:32:02.737Z",
+  "observedAt": "2026-12-17T13:25:56.522Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
     "views": 13727,
-    "likes": 946,
+    "likes": 945,
     "reposts": 339,
     "replies": 51,
     "quotes": 8,
@@ -1000,6 +1000,17 @@
       "metrics": {
         "views": 13727,
         "likes": 946,
+        "reposts": 339,
+        "replies": 51,
+        "quotes": 8,
+        "bookmarks": 16
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:56.522Z",
+      "metrics": {
+        "views": 13727,
+        "likes": 945,
         "reposts": 339,
         "replies": 51,
         "quotes": 8,

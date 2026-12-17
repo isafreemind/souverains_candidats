@@ -4,16 +4,16 @@
   "text": "Est-ce bon de rester dans cette Union européenne qui ne marche pas ?",
   "url": "https://x.com/dupontaignan/status/2132934511046557935",
   "publishedAt": "2026-12-15T20:23:10.000Z",
-  "observedAt": "2026-12-16T02:31:09.742Z",
+  "observedAt": "2026-12-17T13:25:13.676Z",
   "firstSeenAt": "2026-12-16T02:31:09.742Z",
   "isQuote": false,
   "metrics": {
-    "views": 5151,
-    "likes": 173,
-    "reposts": 74,
-    "replies": 12,
-    "quotes": 4,
-    "bookmarks": 5
+    "views": 11934,
+    "likes": 379,
+    "reposts": 156,
+    "replies": 23,
+    "quotes": 5,
+    "bookmarks": 10
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 12,
         "quotes": 4,
         "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:13.676Z",
+      "metrics": {
+        "views": 11934,
+        "likes": 379,
+        "reposts": 156,
+        "replies": 23,
+        "quotes": 5,
+        "bookmarks": 10
       }
     }
   ],

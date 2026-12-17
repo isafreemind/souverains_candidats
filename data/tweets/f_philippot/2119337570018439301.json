@@ -4,7 +4,7 @@
   "text": "Ah oui l’opération Lagarde est lancée et ils sont déjà prêts à tout !…",
   "url": "https://x.com/f_philippot/status/2119337570018439301",
   "publishedAt": "2026-11-08T07:53:46.000Z",
-  "observedAt": "2026-12-17T00:19:55.708Z",
+  "observedAt": "2026-12-17T13:24:30.395Z",
   "firstSeenAt": "2026-11-08T13:37:51.278Z",
   "isQuote": true,
   "metrics": {
@@ -524,6 +524,17 @@
     },
     {
       "observedAt": "2026-12-17T00:19:55.708Z",
+      "metrics": {
+        "views": 28903,
+        "likes": 2112,
+        "reposts": 502,
+        "replies": 209,
+        "quotes": 18,
+        "bookmarks": 31
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:24:30.395Z",
       "metrics": {
         "views": 28903,
         "likes": 2112,

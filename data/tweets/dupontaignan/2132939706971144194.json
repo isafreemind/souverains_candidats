@@ -4,16 +4,16 @@
   "text": "Je veux interdire les syndicats politisés dans la magistrature.",
   "url": "https://x.com/dupontaignan/status/2132939706971144194",
   "publishedAt": "2026-12-15T20:43:48.000Z",
-  "observedAt": "2026-12-16T02:31:09.742Z",
+  "observedAt": "2026-12-17T13:25:13.676Z",
   "firstSeenAt": "2026-12-16T02:31:09.742Z",
   "isQuote": false,
   "metrics": {
-    "views": 2309,
-    "likes": 81,
-    "reposts": 41,
-    "replies": 5,
+    "views": 3790,
+    "likes": 313,
+    "reposts": 111,
+    "replies": 10,
     "quotes": 0,
-    "bookmarks": 1
+    "bookmarks": 3
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 5,
         "quotes": 0,
         "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:13.676Z",
+      "metrics": {
+        "views": 3790,
+        "likes": 313,
+        "reposts": 111,
+        "replies": 10,
+        "quotes": 0,
+        "bookmarks": 3
       }
     }
   ],

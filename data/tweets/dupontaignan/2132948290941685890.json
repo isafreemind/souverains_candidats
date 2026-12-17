@@ -4,16 +4,16 @@
   "text": "Je veux investir 20 milliards d'euros dans Mistral. Pas question que ce fleuron français passe dans les mains étrangères.",
   "url": "https://x.com/dupontaignan/status/2132948290941685890",
   "publishedAt": "2026-12-15T21:17:55.000Z",
-  "observedAt": "2026-12-16T02:31:08.001Z",
+  "observedAt": "2026-12-17T13:25:11.844Z",
   "firstSeenAt": "2026-12-16T02:31:08.001Z",
   "isQuote": false,
   "metrics": {
-    "views": 2295,
-    "likes": 87,
-    "reposts": 27,
-    "replies": 3,
+    "views": 3784,
+    "likes": 157,
+    "reposts": 51,
+    "replies": 5,
     "quotes": 0,
-    "bookmarks": 1
+    "bookmarks": 4
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 3,
         "quotes": 0,
         "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:11.844Z",
+      "metrics": {
+        "views": 3784,
+        "likes": 157,
+        "reposts": 51,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 4
       }
     }
   ],

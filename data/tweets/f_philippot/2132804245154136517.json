@@ -4,14 +4,14 @@
   "text": "Arrêtons d’importer\nAbrogeons la loi Hulot de 2017\n\nAllons-y ! 🇫🇷",
   "url": "https://x.com/f_philippot/status/2132804245154136517",
   "publishedAt": "2026-12-15T11:45:32.000Z",
-  "observedAt": "2026-12-17T00:19:35.544Z",
+  "observedAt": "2026-12-17T13:24:05.191Z",
   "firstSeenAt": "2026-12-16T02:29:04.075Z",
   "isQuote": false,
   "metrics": {
-    "views": 11848,
-    "likes": 898,
-    "reposts": 361,
-    "replies": 31,
+    "views": 12035,
+    "likes": 917,
+    "reposts": 367,
+    "replies": 34,
     "quotes": 5,
     "bookmarks": 7
   },
@@ -34,6 +34,17 @@
         "likes": 898,
         "reposts": 361,
         "replies": 31,
+        "quotes": 5,
+        "bookmarks": 7
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:24:05.191Z",
+      "metrics": {
+        "views": 12035,
+        "likes": 917,
+        "reposts": 367,
+        "replies": 34,
         "quotes": 5,
         "bookmarks": 7
       }

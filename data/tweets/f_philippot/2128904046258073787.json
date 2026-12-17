@@ -4,11 +4,11 @@
   "text": "Ah mince Big Pharma chercherait donc bien d’abord à se faire un maximum de fric ?!…",
   "url": "https://x.com/f_philippot/status/2128904046258073787",
   "publishedAt": "2026-12-04T17:27:32.000Z",
-  "observedAt": "2026-12-17T00:19:40.991Z",
+  "observedAt": "2026-12-17T13:24:11.756Z",
   "firstSeenAt": "2026-12-05T01:04:58.854Z",
   "isQuote": true,
   "metrics": {
-    "views": 17069,
+    "views": 17072,
     "likes": 676,
     "reposts": 271,
     "replies": 25,
@@ -75,6 +75,17 @@
       "observedAt": "2026-12-17T00:19:40.991Z",
       "metrics": {
         "views": 17069,
+        "likes": 676,
+        "reposts": 271,
+        "replies": 25,
+        "quotes": 3,
+        "bookmarks": 21
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:24:11.756Z",
+      "metrics": {
+        "views": 17072,
         "likes": 676,
         "reposts": 271,
         "replies": 25,

@@ -4,16 +4,16 @@
   "text": "Ces 2 là adorent envoyer les peuples faire les guerres et s’en tenir bien loin !",
   "url": "https://x.com/f_philippot/status/2133302008958574998",
   "publishedAt": "2026-12-16T20:43:28.000Z",
-  "observedAt": "2026-12-17T00:19:34.521Z",
+  "observedAt": "2026-12-17T13:24:04.081Z",
   "firstSeenAt": "2026-12-17T00:19:34.521Z",
   "isQuote": true,
   "metrics": {
-    "views": 6540,
-    "likes": 367,
-    "reposts": 93,
-    "replies": 26,
-    "quotes": 0,
-    "bookmarks": 7
+    "views": 15898,
+    "likes": 1199,
+    "reposts": 333,
+    "replies": 73,
+    "quotes": 8,
+    "bookmarks": 18
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 26,
         "quotes": 0,
         "bookmarks": 7
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:24:04.081Z",
+      "metrics": {
+        "views": 15898,
+        "likes": 1199,
+        "reposts": 333,
+        "replies": 73,
+        "quotes": 8,
+        "bookmarks": 18
       }
     }
   ],

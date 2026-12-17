@@ -4,16 +4,16 @@
   "text": "Chaque bisou nous coûte quelques milliards de plus !…🤦🏻‍♂️\n\nQuelle indécence !\nSTOP 🛑",
   "url": "https://x.com/f_philippot/status/2133170360015098117",
   "publishedAt": "2026-12-16T12:00:20.000Z",
-  "observedAt": "2026-12-17T00:19:34.521Z",
+  "observedAt": "2026-12-17T13:24:04.081Z",
   "firstSeenAt": "2026-12-17T00:19:34.521Z",
   "isQuote": false,
   "metrics": {
-    "views": 16922,
-    "likes": 1356,
-    "reposts": 476,
-    "replies": 239,
-    "quotes": 26,
-    "bookmarks": 9
+    "views": 20652,
+    "likes": 1624,
+    "reposts": 562,
+    "replies": 278,
+    "quotes": 32,
+    "bookmarks": 10
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 239,
         "quotes": 26,
         "bookmarks": 9
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:24:04.081Z",
+      "metrics": {
+        "views": 20652,
+        "likes": 1624,
+        "reposts": 562,
+        "replies": 278,
+        "quotes": 32,
+        "bookmarks": 10
       }
     }
   ],

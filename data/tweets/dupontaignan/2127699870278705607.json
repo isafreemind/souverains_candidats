@@ -4,16 +4,16 @@
   "text": "La sécurité des Français qui vont à un banquet à Biarritz n’est même pas assurée… et l’on voudrait faire la guerre à une puissance nucléaire !",
   "url": "https://x.com/dupontaignan/status/2127699870278705607",
   "publishedAt": "2026-12-01T09:42:34.000Z",
-  "observedAt": "2026-12-16T02:31:20.694Z",
+  "observedAt": "2026-12-17T13:25:20.811Z",
   "firstSeenAt": "2026-12-02T02:59:48.620Z",
   "isQuote": false,
   "metrics": {
-    "views": 36754,
+    "views": 36770,
     "likes": 3821,
     "reposts": 1176,
     "replies": 147,
     "quotes": 26,
-    "bookmarks": 81
+    "bookmarks": 80
   },
   "observations": [
     {
@@ -102,6 +102,17 @@
         "replies": 147,
         "quotes": 26,
         "bookmarks": 81
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:20.811Z",
+      "metrics": {
+        "views": 36770,
+        "likes": 3821,
+        "reposts": 1176,
+        "replies": 147,
+        "quotes": 26,
+        "bookmarks": 80
       }
     }
   ],

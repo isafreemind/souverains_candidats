@@ -4,11 +4,11 @@
   "text": "Ce vendredi 11/12 en direct à 10h sur CNews",
   "url": "https://x.com/f_philippot/status/2131270567936598420",
   "publishedAt": "2026-12-11T06:11:15.000Z",
-  "observedAt": "2026-12-17T00:19:37.844Z",
+  "observedAt": "2026-12-17T13:24:07.576Z",
   "firstSeenAt": "2026-12-16T02:29:07.712Z",
   "isQuote": false,
   "metrics": {
-    "views": 7289,
+    "views": 7302,
     "likes": 185,
     "reposts": 58,
     "replies": 14,
@@ -31,6 +31,17 @@
       "observedAt": "2026-12-17T00:19:37.844Z",
       "metrics": {
         "views": 7289,
+        "likes": 185,
+        "reposts": 58,
+        "replies": 14,
+        "quotes": 1,
+        "bookmarks": 3
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:24:07.576Z",
+      "metrics": {
+        "views": 7302,
         "likes": 185,
         "reposts": 58,
         "replies": 14,

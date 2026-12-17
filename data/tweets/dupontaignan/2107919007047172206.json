@@ -4,11 +4,11 @@
   "text": "Vous êtes 17 % (sondage IFOP) à souhaiter ma candidature présidentielle.\nLes petits ruisseaux font les grandes rivières !\nParticipez à la cagnotte présidentielle : https://dons.dupontaignan.fr",
   "url": "https://x.com/dupontaignan/status/2107919007047172206",
   "publishedAt": "2026-10-07T19:40:29.000Z",
-  "observedAt": "2026-12-16T02:31:56.263Z",
+  "observedAt": "2026-12-17T13:25:49.530Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
-    "views": 5222,
+    "views": 5223,
     "likes": 73,
     "reposts": 29,
     "replies": 17,
@@ -1021,6 +1021,17 @@
       "observedAt": "2026-12-16T02:31:56.263Z",
       "metrics": {
         "views": 5222,
+        "likes": 73,
+        "reposts": 29,
+        "replies": 17,
+        "quotes": 2,
+        "bookmarks": 2
+      }
+    },
+    {
+      "observedAt": "2026-12-17T13:25:49.530Z",
+      "metrics": {
+        "views": 5223,
         "likes": 73,
         "reposts": 29,
         "replies": 17,
