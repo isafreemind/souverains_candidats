@@ -1,0 +1,58 @@
+{
+  "observedAt": "2026-12-19T21:27:52.393Z",
+  "source": "https://api.fxtwitter.com",
+  "lookbackDays": 90,
+  "maxPages": 100,
+  "pageSize": 20,
+  "recoveries": [],
+  "followers": [
+    {
+      "handle": "f_asselineau",
+      "followers": 387463,
+      "observedAt": "2026-12-19T21:27:57.447Z"
+    },
+    {
+      "handle": "f_philippot",
+      "followers": 523943,
+      "observedAt": "2026-12-19T21:28:08.218Z"
+    }
+  ],
+  "coverage": [
+    {
+      "handle": "f_asselineau",
+      "observedAt": "2026-12-19T21:27:52.393Z",
+      "lookbackDays": 90,
+      "pages": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "invalid": 0,
+      "reachedCutoff": false,
+      "exhausted": false,
+      "error": "Publications : Error: FxTwitter HTTP 500"
+    },
+    {
+      "handle": "f_philippot",
+      "observedAt": "2026-12-19T21:27:52.393Z",
+      "lookbackDays": 90,
+      "pages": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "invalid": 0,
+      "reachedCutoff": false,
+      "exhausted": false,
+      "error": "Publications : Error: FxTwitter HTTP 500"
+    },
+    {
+      "handle": "dupontaignan",
+      "observedAt": "2026-12-19T21:27:52.393Z",
+      "lookbackDays": 90,
+      "pages": 0,
+      "accepted": 0,
+      "excluded": 0,
+      "invalid": 0,
+      "reachedCutoff": false,
+      "exhausted": false,
+      "error": "Profil : Error: FxTwitter HTTP 404 Publications : Error: FxTwitter HTTP 500"
+    }
+  ]
+}
