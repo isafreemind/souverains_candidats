@@ -1,0 +1,37 @@
+{
+  "id": "2133621753427505528",
+  "handle": "f_philippot",
+  "text": "C’est une plaisanterie ?!",
+  "url": "https://x.com/f_philippot/status/2133621753427505528",
+  "publishedAt": "2026-12-17T17:54:01.000Z",
+  "observedAt": "2026-12-19T12:28:21.822Z",
+  "firstSeenAt": "2026-12-19T12:28:21.822Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 18739,
+    "likes": 1166,
+    "reposts": 285,
+    "replies": 136,
+    "quotes": 6,
+    "bookmarks": 20
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-19T12:28:21.822Z",
+      "metrics": {
+        "views": 18739,
+        "likes": 1166,
+        "reposts": 285,
+        "replies": 136,
+        "quotes": 6,
+        "bookmarks": 20
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-19T12:28:21.822Z",
+      "text": "C’est une plaisanterie ?!"
+    }
+  ]
+}

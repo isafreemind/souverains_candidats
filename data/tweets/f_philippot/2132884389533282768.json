@@ -4,13 +4,13 @@
   "text": "ÉNORME ! Record battu !\n\nDEXIT\nFREXIT\n\nLiberté \nIndépendance !",
   "url": "https://x.com/f_philippot/status/2132884389533282768",
   "publishedAt": "2026-12-15T17:04:00.000Z",
-  "observedAt": "2026-12-17T13:24:05.191Z",
+  "observedAt": "2026-12-19T12:28:24.840Z",
   "firstSeenAt": "2026-12-16T02:29:04.075Z",
   "isQuote": true,
   "metrics": {
-    "views": 18946,
-    "likes": 668,
-    "reposts": 199,
+    "views": 19862,
+    "likes": 677,
+    "reposts": 202,
     "replies": 20,
     "quotes": 1,
     "bookmarks": 10
@@ -44,6 +44,17 @@
         "views": 18946,
         "likes": 668,
         "reposts": 199,
+        "replies": 20,
+        "quotes": 1,
+        "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:24.840Z",
+      "metrics": {
+        "views": 19862,
+        "likes": 677,
+        "reposts": 202,
         "replies": 20,
         "quotes": 1,
         "bookmarks": 10

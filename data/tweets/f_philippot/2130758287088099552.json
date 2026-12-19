@@ -4,13 +4,13 @@
   "text": "Il vient voir Papa Noël pour gratter un petit chèque supplémentaire …",
   "url": "https://x.com/f_philippot/status/2130758287088099552",
   "publishedAt": "2026-12-09T20:15:37.000Z",
-  "observedAt": "2026-12-17T13:24:08.766Z",
+  "observedAt": "2026-12-19T12:28:28.766Z",
   "firstSeenAt": "2026-12-16T02:29:09.498Z",
   "isQuote": true,
   "metrics": {
-    "views": 17426,
-    "likes": 1246,
-    "reposts": 293,
+    "views": 17441,
+    "likes": 1244,
+    "reposts": 291,
     "replies": 51,
     "quotes": 5,
     "bookmarks": 9
@@ -44,6 +44,17 @@
         "views": 17426,
         "likes": 1246,
         "reposts": 293,
+        "replies": 51,
+        "quotes": 5,
+        "bookmarks": 9
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:28.766Z",
+      "metrics": {
+        "views": 17441,
+        "likes": 1244,
+        "reposts": 291,
         "replies": 51,
         "quotes": 5,
         "bookmarks": 9

@@ -4,13 +4,13 @@
   "text": "Rediffusons partout cette parole si juste du regretté Marleix ! (cf vidéo ⤵️)",
   "url": "https://x.com/f_philippot/status/2110771376881795567",
   "publishedAt": "2026-10-15T16:34:47.000Z",
-  "observedAt": "2026-12-17T00:20:08.438Z",
+  "observedAt": "2026-12-19T12:29:01.834Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 32974,
-    "likes": 3291,
-    "reposts": 1513,
+    "views": 32975,
+    "likes": 3290,
+    "reposts": 1510,
     "replies": 27,
     "quotes": 14,
     "bookmarks": 101
@@ -1012,6 +1012,17 @@
         "views": 32974,
         "likes": 3291,
         "reposts": 1513,
+        "replies": 27,
+        "quotes": 14,
+        "bookmarks": 101
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:29:01.834Z",
+      "metrics": {
+        "views": 32975,
+        "likes": 3290,
+        "reposts": 1510,
         "replies": 27,
         "quotes": 14,
         "bookmarks": 101

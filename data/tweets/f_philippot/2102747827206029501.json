@@ -4,11 +4,11 @@
   "text": "Haha quelle surprise !…🤦🏻‍♂️",
   "url": "https://x.com/f_philippot/status/2102747827206029501",
   "publishedAt": "2026-09-23T13:12:03.000Z",
-  "observedAt": "2026-12-17T00:20:20.003Z",
+  "observedAt": "2026-12-19T12:29:15.940Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 31758,
+    "views": 31759,
     "likes": 1808,
     "reposts": 654,
     "replies": 85,
@@ -1010,6 +1010,17 @@
       "observedAt": "2026-12-17T00:20:20.003Z",
       "metrics": {
         "views": 31758,
+        "likes": 1808,
+        "reposts": 654,
+        "replies": 85,
+        "quotes": 10,
+        "bookmarks": 16
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:29:15.940Z",
+      "metrics": {
+        "views": 31759,
         "likes": 1808,
         "reposts": 654,
         "replies": 85,

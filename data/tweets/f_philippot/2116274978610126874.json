@@ -4,13 +4,13 @@
   "text": "Eh bien sortez de l’UE !\nLaissez la porte ouverte on arrive !",
   "url": "https://x.com/f_philippot/status/2116274978610126874",
   "publishedAt": "2026-10-30T21:04:08.000Z",
-  "observedAt": "2026-12-17T00:19:59.833Z",
+  "observedAt": "2026-12-19T12:28:51.997Z",
   "firstSeenAt": "2026-10-30T22:28:48.078Z",
   "isQuote": true,
   "metrics": {
-    "views": 18986,
-    "likes": 1159,
-    "reposts": 230,
+    "views": 18987,
+    "likes": 1156,
+    "reposts": 229,
     "replies": 19,
     "quotes": 1,
     "bookmarks": 12
@@ -704,6 +704,17 @@
         "views": 18986,
         "likes": 1159,
         "reposts": 230,
+        "replies": 19,
+        "quotes": 1,
+        "bookmarks": 12
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:51.997Z",
+      "metrics": {
+        "views": 18987,
+        "likes": 1156,
+        "reposts": 229,
         "replies": 19,
         "quotes": 1,
         "bookmarks": 12

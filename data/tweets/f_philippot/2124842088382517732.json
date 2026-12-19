@@ -4,13 +4,13 @@
   "text": "Encore ce matin un malaise à côté de Macron ! (cf vidéo ⤵️)\n\nDécidément là où Macron passe, les évanouissements se multiplient…",
   "url": "https://x.com/f_philippot/status/2124842088382517732",
   "publishedAt": "2026-11-23T12:26:46.000Z",
-  "observedAt": "2026-12-17T13:24:17.503Z",
+  "observedAt": "2026-12-19T12:28:37.219Z",
   "firstSeenAt": "2026-11-23T18:26:31.814Z",
   "isQuote": false,
   "metrics": {
-    "views": 75394,
-    "likes": 1390,
-    "reposts": 452,
+    "views": 75401,
+    "likes": 1389,
+    "reposts": 451,
     "replies": 247,
     "quotes": 25,
     "bookmarks": 70
@@ -220,6 +220,17 @@
         "views": 75394,
         "likes": 1390,
         "reposts": 452,
+        "replies": 247,
+        "quotes": 25,
+        "bookmarks": 70
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:37.219Z",
+      "metrics": {
+        "views": 75401,
+        "likes": 1389,
+        "reposts": 451,
         "replies": 247,
         "quotes": 25,
         "bookmarks": 70

@@ -4,13 +4,13 @@
   "text": "Bah voyons !\n\nDécidément on avait vu juste sur tout !",
   "url": "https://x.com/f_philippot/status/2111836249895940154",
   "publishedAt": "2026-10-18T15:06:12.000Z",
-  "observedAt": "2026-12-17T00:20:06.352Z",
+  "observedAt": "2026-12-19T12:28:59.265Z",
   "firstSeenAt": "2026-10-18T20:53:19.232Z",
   "isQuote": true,
   "metrics": {
-    "views": 17973,
-    "likes": 916,
-    "reposts": 299,
+    "views": 17974,
+    "likes": 915,
+    "reposts": 298,
     "replies": 24,
     "quotes": 1,
     "bookmarks": 11
@@ -946,6 +946,17 @@
         "views": 17973,
         "likes": 916,
         "reposts": 299,
+        "replies": 24,
+        "quotes": 1,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:59.265Z",
+      "metrics": {
+        "views": 17974,
+        "likes": 915,
+        "reposts": 298,
         "replies": 24,
         "quotes": 1,
         "bookmarks": 11

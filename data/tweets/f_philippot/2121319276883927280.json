@@ -4,13 +4,13 @@
   "text": "En direct sur BFM TV à 23h10 ce vendredi soir",
   "url": "https://x.com/f_philippot/status/2121319276883927280",
   "publishedAt": "2026-11-13T19:08:22.000Z",
-  "observedAt": "2026-12-17T13:24:24.162Z",
+  "observedAt": "2026-12-19T12:28:43.718Z",
   "firstSeenAt": "2026-11-13T23:40:10.047Z",
   "isQuote": false,
   "metrics": {
-    "views": 10621,
-    "likes": 193,
-    "reposts": 58,
+    "views": 10623,
+    "likes": 191,
+    "reposts": 57,
     "replies": 18,
     "quotes": 4,
     "bookmarks": 1
@@ -418,6 +418,17 @@
         "views": 10621,
         "likes": 193,
         "reposts": 58,
+        "replies": 18,
+        "quotes": 4,
+        "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:43.718Z",
+      "metrics": {
+        "views": 10623,
+        "likes": 191,
+        "reposts": 57,
         "replies": 18,
         "quotes": 4,
         "bookmarks": 1

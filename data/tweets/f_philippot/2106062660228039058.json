@@ -4,11 +4,11 @@
   "text": "Le chaos…puis l’état d’urgence ?…",
   "url": "https://x.com/f_philippot/status/2106062660228039058",
   "publishedAt": "2026-10-02T16:44:01.000Z",
-  "observedAt": "2026-12-17T00:20:14.807Z",
+  "observedAt": "2026-12-19T12:29:09.644Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 35007,
+    "views": 35008,
     "likes": 1126,
     "reposts": 360,
     "replies": 83,
@@ -1010,6 +1010,17 @@
       "observedAt": "2026-12-17T00:20:14.807Z",
       "metrics": {
         "views": 35007,
+        "likes": 1126,
+        "reposts": 360,
+        "replies": 83,
+        "quotes": 7,
+        "bookmarks": 37
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:29:09.644Z",
+      "metrics": {
+        "views": 35008,
         "likes": 1126,
         "reposts": 360,
         "replies": 83,

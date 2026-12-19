@@ -4,16 +4,16 @@
   "text": "Débat totalement vain\nL’euro n’est pas notre monnaie \n\nNotre monnaie : le FRANC ⤵️",
   "url": "https://x.com/f_philippot/status/2133546188389675324",
   "publishedAt": "2026-12-17T12:53:45.000Z",
-  "observedAt": "2026-12-17T13:24:04.081Z",
+  "observedAt": "2026-12-19T12:28:21.822Z",
   "firstSeenAt": "2026-12-17T13:24:04.081Z",
   "isQuote": true,
   "metrics": {
-    "views": 2778,
-    "likes": 89,
-    "reposts": 30,
-    "replies": 11,
-    "quotes": 1,
-    "bookmarks": 1
+    "views": 12960,
+    "likes": 819,
+    "reposts": 237,
+    "replies": 40,
+    "quotes": 2,
+    "bookmarks": 16
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 11,
         "quotes": 1,
         "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:21.822Z",
+      "metrics": {
+        "views": 12960,
+        "likes": 819,
+        "reposts": 237,
+        "replies": 40,
+        "quotes": 2,
+        "bookmarks": 16
       }
     }
   ],

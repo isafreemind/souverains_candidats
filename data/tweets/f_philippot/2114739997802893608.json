@@ -4,13 +4,13 @@
   "text": "Alors il faut sortir de l’UE ! \nSinon c’est du blabla !\n\nAprès la débardellisation, la refrexitisation !\nSinon la trahison !",
   "url": "https://x.com/f_philippot/status/2114739997802893608",
   "publishedAt": "2026-10-26T15:24:40.000Z",
-  "observedAt": "2026-12-17T00:20:02.122Z",
+  "observedAt": "2026-12-19T12:28:54.357Z",
   "firstSeenAt": "2026-10-26T22:45:37.133Z",
   "isQuote": true,
   "metrics": {
-    "views": 15536,
+    "views": 15537,
     "likes": 720,
-    "reposts": 223,
+    "reposts": 222,
     "replies": 28,
     "quotes": 4,
     "bookmarks": 10
@@ -770,6 +770,17 @@
         "views": 15536,
         "likes": 720,
         "reposts": 223,
+        "replies": 28,
+        "quotes": 4,
+        "bookmarks": 10
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:54.357Z",
+      "metrics": {
+        "views": 15537,
+        "likes": 720,
+        "reposts": 222,
         "replies": 28,
         "quotes": 4,
         "bookmarks": 10

@@ -4,11 +4,11 @@
   "text": "Tiens tiens : Macron a envie que ça dégénère manifestement…\n\nVoyez ça ⤵️",
   "url": "https://x.com/f_philippot/status/2114021187848139060",
   "publishedAt": "2026-10-24T15:48:22.000Z",
-  "observedAt": "2026-12-17T00:20:03.200Z",
+  "observedAt": "2026-12-19T12:28:55.318Z",
   "firstSeenAt": "2026-10-24T20:57:55.340Z",
   "isQuote": false,
   "metrics": {
-    "views": 19152,
+    "views": 19154,
     "likes": 534,
     "reposts": 182,
     "replies": 26,
@@ -812,6 +812,17 @@
       "observedAt": "2026-12-17T00:20:03.200Z",
       "metrics": {
         "views": 19152,
+        "likes": 534,
+        "reposts": 182,
+        "replies": 26,
+        "quotes": 0,
+        "bookmarks": 19
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:55.318Z",
+      "metrics": {
+        "views": 19154,
         "likes": 534,
         "reposts": 182,
         "replies": 26,

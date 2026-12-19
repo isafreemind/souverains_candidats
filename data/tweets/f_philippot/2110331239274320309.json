@@ -4,13 +4,13 @@
   "text": "Lola, 4 ans déjà.\n\nOn n’oublie rien.",
   "url": "https://x.com/f_philippot/status/2110331239274320309",
   "publishedAt": "2026-10-14T11:25:50.000Z",
-  "observedAt": "2026-12-17T00:20:08.438Z",
+  "observedAt": "2026-12-19T12:29:03.040Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": false,
   "metrics": {
     "views": 19284,
-    "likes": 2957,
-    "reposts": 595,
+    "likes": 2954,
+    "reposts": 594,
     "replies": 65,
     "quotes": 11,
     "bookmarks": 16
@@ -1012,6 +1012,17 @@
         "views": 19284,
         "likes": 2957,
         "reposts": 595,
+        "replies": 65,
+        "quotes": 11,
+        "bookmarks": 16
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:29:03.040Z",
+      "metrics": {
+        "views": 19284,
+        "likes": 2954,
+        "reposts": 594,
         "replies": 65,
         "quotes": 11,
         "bookmarks": 16

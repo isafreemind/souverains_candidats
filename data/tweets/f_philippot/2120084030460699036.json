@@ -4,13 +4,13 @@
   "text": "Il faut bien sûr destituer Macron !\nSans hésitation !",
   "url": "https://x.com/f_philippot/status/2120084030460699036",
   "publishedAt": "2026-11-10T09:19:56.000Z",
-  "observedAt": "2026-12-17T13:24:26.811Z",
+  "observedAt": "2026-12-19T12:28:46.180Z",
   "firstSeenAt": "2026-11-10T15:02:08.821Z",
   "isQuote": true,
   "metrics": {
-    "views": 19409,
-    "likes": 1456,
-    "reposts": 466,
+    "views": 19412,
+    "likes": 1454,
+    "reposts": 465,
     "replies": 70,
     "quotes": 9,
     "bookmarks": 21
@@ -495,6 +495,17 @@
         "views": 19409,
         "likes": 1456,
         "reposts": 466,
+        "replies": 70,
+        "quotes": 9,
+        "bookmarks": 21
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:46.180Z",
+      "metrics": {
+        "views": 19412,
+        "likes": 1454,
+        "reposts": 465,
         "replies": 70,
         "quotes": 9,
         "bookmarks": 21

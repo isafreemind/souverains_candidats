@@ -4,13 +4,13 @@
   "text": "Macron se planque.\n\nIl doit présenter immédiatement sa DÉMISSION pour apaiser la situation !",
   "url": "https://x.com/f_philippot/status/2111468863950913574",
   "publishedAt": "2026-10-17T14:46:21.000Z",
-  "observedAt": "2026-12-17T00:20:07.440Z",
+  "observedAt": "2026-12-19T12:29:00.552Z",
   "firstSeenAt": "2026-10-17T20:42:58.047Z",
   "isQuote": true,
   "metrics": {
     "views": 102499,
-    "likes": 9204,
-    "reposts": 2760,
+    "likes": 9200,
+    "reposts": 2756,
     "replies": 436,
     "quotes": 56,
     "bookmarks": 89
@@ -968,6 +968,17 @@
         "views": 102499,
         "likes": 9204,
         "reposts": 2760,
+        "replies": 436,
+        "quotes": 56,
+        "bookmarks": 89
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:29:00.552Z",
+      "metrics": {
+        "views": 102499,
+        "likes": 9200,
+        "reposts": 2756,
         "replies": 436,
         "quotes": 56,
         "bookmarks": 89

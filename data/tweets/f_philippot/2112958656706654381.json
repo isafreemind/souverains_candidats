@@ -4,11 +4,11 @@
   "text": "Imparable ! ⤵️",
   "url": "https://x.com/f_philippot/status/2112958656706654381",
   "publishedAt": "2026-10-21T17:26:15.000Z",
-  "observedAt": "2026-12-17T00:20:04.218Z",
+  "observedAt": "2026-12-19T12:28:57.970Z",
   "firstSeenAt": "2026-10-21T21:49:37.124Z",
   "isQuote": true,
   "metrics": {
-    "views": 53841,
+    "views": 53843,
     "likes": 2458,
     "reposts": 785,
     "replies": 52,
@@ -878,6 +878,17 @@
       "observedAt": "2026-12-17T00:20:04.218Z",
       "metrics": {
         "views": 53841,
+        "likes": 2458,
+        "reposts": 785,
+        "replies": 52,
+        "quotes": 12,
+        "bookmarks": 86
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:57.970Z",
+      "metrics": {
+        "views": 53843,
         "likes": 2458,
         "reposts": 785,
         "replies": 52,

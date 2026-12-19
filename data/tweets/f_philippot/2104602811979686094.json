@@ -4,13 +4,13 @@
   "text": "Je suis français, l’UE 🇪🇺 est mon ennemi.\n\nFREXIT",
   "url": "https://x.com/f_philippot/status/2104602811979686094",
   "publishedAt": "2026-09-28T16:03:06.000Z",
-  "observedAt": "2026-12-17T00:20:16.840Z",
+  "observedAt": "2026-12-19T12:29:12.069Z",
   "firstSeenAt": "2026-10-17T07:34:05.595Z",
   "isQuote": true,
   "metrics": {
-    "views": 52490,
-    "likes": 5047,
-    "reposts": 1136,
+    "views": 52498,
+    "likes": 5042,
+    "reposts": 1135,
     "replies": 108,
     "quotes": 44,
     "bookmarks": 34
@@ -1012,6 +1012,17 @@
         "views": 52490,
         "likes": 5047,
         "reposts": 1136,
+        "replies": 108,
+        "quotes": 44,
+        "bookmarks": 34
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:29:12.069Z",
+      "metrics": {
+        "views": 52498,
+        "likes": 5042,
+        "reposts": 1135,
         "replies": 108,
         "quotes": 44,
         "bookmarks": 34

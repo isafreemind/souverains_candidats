@@ -4,13 +4,13 @@
   "text": "On ne demande qu’une seule chose à la Commission européenne : TAISEZ-VOUS !",
   "url": "https://x.com/f_philippot/status/2112249366765334781",
   "publishedAt": "2026-10-19T18:27:47.000Z",
-  "observedAt": "2026-12-17T00:20:05.333Z",
+  "observedAt": "2026-12-19T12:28:59.265Z",
   "firstSeenAt": "2026-10-19T22:27:34.782Z",
   "isQuote": true,
   "metrics": {
     "views": 15962,
-    "likes": 843,
-    "reposts": 223,
+    "likes": 841,
+    "reposts": 222,
     "replies": 26,
     "quotes": 4,
     "bookmarks": 5
@@ -924,6 +924,17 @@
         "views": 15962,
         "likes": 843,
         "reposts": 223,
+        "replies": 26,
+        "quotes": 4,
+        "bookmarks": 5
+      }
+    },
+    {
+      "observedAt": "2026-12-19T12:28:59.265Z",
+      "metrics": {
+        "views": 15962,
+        "likes": 841,
+        "reposts": 222,
         "replies": 26,
         "quotes": 4,
         "bookmarks": 5
