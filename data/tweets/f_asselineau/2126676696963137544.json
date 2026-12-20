@@ -4,12 +4,12 @@
   "text": "RÉUNION PUBLIQUE À NICE\ndans quelques instants !",
   "url": "https://x.com/f_asselineau/status/2126676696963137544",
   "publishedAt": "2026-11-28T13:56:50.000Z",
-  "observedAt": "2026-12-17T22:14:14.402Z",
+  "observedAt": "2026-12-20T12:33:59.645Z",
   "firstSeenAt": "2026-11-28T15:39:34.981Z",
   "isQuote": true,
   "metrics": {
-    "views": 20552,
-    "likes": 1023,
+    "views": 20567,
+    "likes": 1024,
     "reposts": 283,
     "replies": 14,
     "quotes": 2,
@@ -153,6 +153,17 @@
       "metrics": {
         "views": 20552,
         "likes": 1023,
+        "reposts": 283,
+        "replies": 14,
+        "quotes": 2,
+        "bookmarks": 22
+      }
+    },
+    {
+      "observedAt": "2026-12-20T12:33:59.645Z",
+      "metrics": {
+        "views": 20567,
+        "likes": 1024,
         "reposts": 283,
         "replies": 14,
         "quotes": 2,
