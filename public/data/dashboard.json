@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:34:48.871Z",
+  "generatedAt": "2026-12-23T23:13:53.400Z",
   "posts": [
     {
       "id": "1979120963016151483",
@@ -134625,31 +134625,7 @@
   "coverage": [
     {
       "handle": "f_asselineau",
-      "observedAt": "2026-12-20T12:33:53.134Z",
-      "pages": 22,
-      "accepted": 348,
-      "lookbackDays": 90,
-      "excluded": 20,
-      "invalid": 0,
-      "reachedCutoff": true,
-      "exhausted": false,
-      "error": null
-    },
-    {
-      "handle": "f_philippot",
-      "observedAt": "2026-12-20T12:33:53.134Z",
-      "pages": 1,
-      "accepted": 18,
-      "lookbackDays": 90,
-      "excluded": 2,
-      "invalid": 0,
-      "reachedCutoff": false,
-      "exhausted": false,
-      "error": "Publications : Error: FxTwitter HTTP 500"
-    },
-    {
-      "handle": "dupontaignan",
-      "observedAt": "2026-12-20T12:33:53.134Z",
+      "observedAt": "2026-12-23T23:11:40.233Z",
       "pages": 0,
       "accepted": 0,
       "lookbackDays": 90,
@@ -134657,7 +134633,31 @@
       "invalid": 0,
       "reachedCutoff": false,
       "exhausted": false,
-      "error": "Publications : Error: FxTwitter HTTP 500"
+      "error": "Profil : Error: FxTwitter HTTP 404 Publications : Error: FxTwitter HTTP 404"
+    },
+    {
+      "handle": "f_philippot",
+      "observedAt": "2026-12-23T23:11:40.233Z",
+      "pages": 0,
+      "accepted": 0,
+      "lookbackDays": 90,
+      "excluded": 0,
+      "invalid": 0,
+      "reachedCutoff": false,
+      "exhausted": false,
+      "error": "Profil : Error: FxTwitter HTTP 404 Publications : Error: FxTwitter HTTP 404"
+    },
+    {
+      "handle": "dupontaignan",
+      "observedAt": "2026-12-23T23:11:40.233Z",
+      "pages": 0,
+      "accepted": 0,
+      "lookbackDays": 90,
+      "excluded": 0,
+      "invalid": 0,
+      "reachedCutoff": false,
+      "exhausted": false,
+      "error": "Profil : Error: FxTwitter HTTP 404 Publications : Error: FxTwitter HTTP 404"
     }
   ]
 }
