@@ -4,11 +4,11 @@
   "text": "Direct n°132- François Asselineau répond à vos questions https://x.com/i/broadcasts/1jxXgBWzmQvJZ",
   "url": "https://x.com/f_asselineau/status/2115522905744507250",
   "publishedAt": "2026-10-28T19:15:39.000Z",
-  "observedAt": "2026-12-20T12:34:08.194Z",
+  "observedAt": "2026-12-25T23:01:30.352Z",
   "firstSeenAt": "2026-10-29T13:14:54.296Z",
   "isQuote": false,
   "metrics": {
-    "views": 15677,
+    "views": 15684,
     "likes": 512,
     "reposts": 175,
     "replies": 8,
@@ -548,6 +548,17 @@
       "observedAt": "2026-12-20T12:34:08.194Z",
       "metrics": {
         "views": 15677,
+        "likes": 512,
+        "reposts": 175,
+        "replies": 8,
+        "quotes": 6,
+        "bookmarks": 12
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:30.352Z",
+      "metrics": {
+        "views": 15684,
         "likes": 512,
         "reposts": 175,
         "replies": 8,

@@ -4,16 +4,16 @@
   "text": "Quelle est donc encore cette dinguerie ?!\nUne taxe Internet de 10 milliards d’euros vient d’être votée ! Tous vos abonnements vont augmenter.\n\nEt le RN s’est…abstenu ! 🤦🏻‍♂️\n\nVoyez ça ⤵️",
   "url": "https://x.com/f_philippot/status/2116190485710786998",
   "publishedAt": "2026-10-30T15:28:23.000Z",
-  "observedAt": "2026-12-19T12:28:51.997Z",
+  "observedAt": "2026-12-25T23:02:17.464Z",
   "firstSeenAt": "2026-10-30T22:28:48.078Z",
   "isQuote": true,
   "metrics": {
-    "views": 47294,
+    "views": 47312,
     "likes": 2039,
     "reposts": 1009,
     "replies": 131,
     "quotes": 21,
-    "bookmarks": 81
+    "bookmarks": 80
   },
   "observations": [
     {
@@ -707,6 +707,17 @@
         "replies": 131,
         "quotes": 21,
         "bookmarks": 81
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:02:17.464Z",
+      "metrics": {
+        "views": 47312,
+        "likes": 2039,
+        "reposts": 1009,
+        "replies": 131,
+        "quotes": 21,
+        "bookmarks": 80
       }
     }
   ],

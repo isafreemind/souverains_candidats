@@ -4,11 +4,11 @@
   "text": "Avec les Patriotes nous nous réunissons très nombreux ce 9 novembre pour le Général de Gaulle et pour la France ! 🇫🇷🇫🇷🇫🇷",
   "url": "https://x.com/f_philippot/status/2119782763926847589",
   "publishedAt": "2026-11-09T13:22:49.000Z",
-  "observedAt": "2026-12-19T12:28:46.180Z",
+  "observedAt": "2026-12-25T23:02:10.185Z",
   "firstSeenAt": "2026-11-09T16:35:50.553Z",
   "isQuote": false,
   "metrics": {
-    "views": 11111,
+    "views": 11114,
     "likes": 377,
     "reposts": 114,
     "replies": 18,
@@ -526,6 +526,17 @@
       "observedAt": "2026-12-19T12:28:46.180Z",
       "metrics": {
         "views": 11111,
+        "likes": 377,
+        "reposts": 114,
+        "replies": 18,
+        "quotes": 3,
+        "bookmarks": 4
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:02:10.185Z",
+      "metrics": {
+        "views": 11114,
         "likes": 377,
         "reposts": 114,
         "replies": 18,

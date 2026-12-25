@@ -4,16 +4,16 @@
   "text": "- Panne mondiale d’Outlook / Microsoft 365\n\n- Panne générale aviation : avions américains cloués au sol, jamais vu depuis le 11/09/2001\n\n- Panne majeure de Workday (la plateforme RH/paie/avantages/congés utilisée par plus de 11 500 entreprises) le vendredi 13 novembre 2026 également \n\nComme le sentiment d’une perte de contrôle, d’un chaos qui se diffuse.\nQue se passe-t-il vraiment ?",
   "url": "https://x.com/f_philippot/status/2121505239534535058",
   "publishedAt": "2026-11-14T07:27:19.000Z",
-  "observedAt": "2026-12-19T12:28:43.718Z",
+  "observedAt": "2026-12-25T23:02:07.259Z",
   "firstSeenAt": "2026-11-14T13:40:09.444Z",
   "isQuote": false,
   "metrics": {
-    "views": 120366,
+    "views": 120388,
     "likes": 1711,
-    "reposts": 663,
-    "replies": 185,
+    "reposts": 664,
+    "replies": 184,
     "quotes": 19,
-    "bookmarks": 155
+    "bookmarks": 154
   },
   "observations": [
     {
@@ -421,6 +421,17 @@
         "replies": 185,
         "quotes": 19,
         "bookmarks": 155
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:02:07.259Z",
+      "metrics": {
+        "views": 120388,
+        "likes": 1711,
+        "reposts": 664,
+        "replies": 184,
+        "quotes": 19,
+        "bookmarks": 154
       }
     }
   ],

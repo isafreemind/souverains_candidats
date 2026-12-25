@@ -4,13 +4,13 @@
   "text": "C’est maintenant, je suis interrogé par Sky sur @Thinker_View. \n\nUn entretien à partager. \n\nhttps://www.youtube.com/live/dePAn-neqbw",
   "url": "https://x.com/f_asselineau/status/2127466487313232235",
   "publishedAt": "2026-11-30T18:15:11.000Z",
-  "observedAt": "2026-12-20T12:33:59.645Z",
+  "observedAt": "2026-12-25T23:01:21.150Z",
   "firstSeenAt": "2026-11-30T19:27:54.817Z",
   "isQuote": false,
   "metrics": {
-    "views": 42568,
+    "views": 42606,
     "likes": 1666,
-    "reposts": 533,
+    "reposts": 534,
     "replies": 48,
     "quotes": 12,
     "bookmarks": 62
@@ -143,6 +143,17 @@
         "views": 42568,
         "likes": 1666,
         "reposts": 533,
+        "replies": 48,
+        "quotes": 12,
+        "bookmarks": 62
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:21.150Z",
+      "metrics": {
+        "views": 42606,
+        "likes": 1666,
+        "reposts": 534,
         "replies": 48,
         "quotes": 12,
         "bookmarks": 62

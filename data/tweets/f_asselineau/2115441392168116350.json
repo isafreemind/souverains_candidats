@@ -4,16 +4,16 @@
   "text": "SANS COMMENTAIRES",
   "url": "https://x.com/f_asselineau/status/2115441392168116350",
   "publishedAt": "2026-10-28T13:51:45.000Z",
-  "observedAt": "2026-12-20T12:34:08.194Z",
+  "observedAt": "2026-12-25T23:01:30.352Z",
   "firstSeenAt": "2026-10-28T22:41:01.281Z",
   "isQuote": false,
   "metrics": {
-    "views": 105969,
-    "likes": 6830,
-    "reposts": 2563,
-    "replies": 382,
+    "views": 105987,
+    "likes": 6828,
+    "reposts": 2562,
+    "replies": 381,
     "quotes": 90,
-    "bookmarks": 255
+    "bookmarks": 254
   },
   "observations": [
     {
@@ -784,6 +784,17 @@
         "replies": 382,
         "quotes": 90,
         "bookmarks": 255
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:30.352Z",
+      "metrics": {
+        "views": 105987,
+        "likes": 6828,
+        "reposts": 2562,
+        "replies": 381,
+        "quotes": 90,
+        "bookmarks": 254
       }
     }
   ],

@@ -1,0 +1,37 @@
+{
+  "id": "2136366296401125748",
+  "handle": "f_philippot",
+  "text": "Non, « la menace pour la santé publique » ce sont des produits mal testés, dangereux, qu’on met sur le marché en seulement quelques mois !\n\nEt joyeux Noël !",
+  "url": "https://x.com/f_philippot/status/2136366296401125748",
+  "publishedAt": "2026-12-25T07:39:51.000Z",
+  "observedAt": "2026-12-25T23:01:43.454Z",
+  "firstSeenAt": "2026-12-25T23:01:43.454Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 15323,
+    "likes": 1146,
+    "reposts": 329,
+    "replies": 49,
+    "quotes": 7,
+    "bookmarks": 24
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-25T23:01:43.454Z",
+      "metrics": {
+        "views": 15323,
+        "likes": 1146,
+        "reposts": 329,
+        "replies": 49,
+        "quotes": 7,
+        "bookmarks": 24
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-25T23:01:43.454Z",
+      "text": "Non, « la menace pour la santé publique » ce sont des produits mal testés, dangereux, qu’on met sur le marché en seulement quelques mois !\n\nEt joyeux Noël !"
+    }
+  ]
+}

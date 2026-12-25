@@ -1,0 +1,37 @@
+{
+  "id": "2136053990647345446",
+  "handle": "f_philippot",
+  "text": "Non.\n\nLe désavantage de la France peut se résumer en un mot : l’Europe.\n\nPlutôt.",
+  "url": "https://x.com/f_philippot/status/2136053990647345446",
+  "publishedAt": "2026-12-24T10:58:51.000Z",
+  "observedAt": "2026-12-25T23:01:43.454Z",
+  "firstSeenAt": "2026-12-25T23:01:43.454Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 14763,
+    "likes": 356,
+    "reposts": 102,
+    "replies": 13,
+    "quotes": 6,
+    "bookmarks": 10
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-25T23:01:43.454Z",
+      "metrics": {
+        "views": 14763,
+        "likes": 356,
+        "reposts": 102,
+        "replies": 13,
+        "quotes": 6,
+        "bookmarks": 10
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-25T23:01:43.454Z",
+      "text": "Non.\n\nLe désavantage de la France peut se résumer en un mot : l’Europe.\n\nPlutôt."
+    }
+  ]
+}

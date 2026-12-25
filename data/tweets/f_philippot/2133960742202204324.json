@@ -4,16 +4,16 @@
   "text": "À 19h ce vendredi 18/12 en direct sur ma chaîne YouTube : Actualité et vos questions ! 🇫🇷",
   "url": "https://x.com/f_philippot/status/2133960742202204324",
   "publishedAt": "2026-12-18T16:21:02.000Z",
-  "observedAt": "2026-12-20T12:34:31.610Z",
+  "observedAt": "2026-12-25T23:01:47.500Z",
   "firstSeenAt": "2026-12-19T12:28:21.822Z",
   "isQuote": false,
   "metrics": {
-    "views": 7272,
-    "likes": 137,
-    "reposts": 49,
+    "views": 7738,
+    "likes": 139,
+    "reposts": 51,
     "replies": 8,
     "quotes": 2,
-    "bookmarks": 1
+    "bookmarks": 2
   },
   "observations": [
     {
@@ -36,6 +36,17 @@
         "replies": 8,
         "quotes": 2,
         "bookmarks": 1
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:47.500Z",
+      "metrics": {
+        "views": 7738,
+        "likes": 139,
+        "reposts": 51,
+        "replies": 8,
+        "quotes": 2,
+        "bookmarks": 2
       }
     }
   ],

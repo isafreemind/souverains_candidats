@@ -4,11 +4,11 @@
   "text": "Mais qu’il arrête ! Il part dans quelques semaines, qu’il ne fasse surtout plus RIEN.\n\nRien ! Et dehors !",
   "url": "https://x.com/f_philippot/status/2132151191299629233",
   "publishedAt": "2026-12-13T16:30:32.000Z",
-  "observedAt": "2026-12-19T12:28:26.168Z",
+  "observedAt": "2026-12-25T23:01:50.786Z",
   "firstSeenAt": "2026-12-16T02:29:05.814Z",
   "isQuote": true,
   "metrics": {
-    "views": 19200,
+    "views": 19325,
     "likes": 1063,
     "reposts": 267,
     "replies": 27,
@@ -53,6 +53,17 @@
       "observedAt": "2026-12-19T12:28:26.168Z",
       "metrics": {
         "views": 19200,
+        "likes": 1063,
+        "reposts": 267,
+        "replies": 27,
+        "quotes": 2,
+        "bookmarks": 14
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:50.786Z",
+      "metrics": {
+        "views": 19325,
         "likes": 1063,
         "reposts": 267,
         "replies": 27,

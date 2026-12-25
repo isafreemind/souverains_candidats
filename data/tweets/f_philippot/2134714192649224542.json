@@ -1,0 +1,37 @@
+{
+  "id": "2134714192649224542",
+  "handle": "f_philippot",
+  "text": "Pas IA.\nElle vient de publier ça sur son compte Instagram.\n\nElle est très gênante…",
+  "url": "https://x.com/f_philippot/status/2134714192649224542",
+  "publishedAt": "2026-12-20T18:14:59.000Z",
+  "observedAt": "2026-12-25T23:01:45.746Z",
+  "firstSeenAt": "2026-12-25T23:01:45.746Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 280510,
+    "likes": 3100,
+    "reposts": 570,
+    "replies": 836,
+    "quotes": 106,
+    "bookmarks": 286
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-25T23:01:45.746Z",
+      "metrics": {
+        "views": 280510,
+        "likes": 3100,
+        "reposts": 570,
+        "replies": 836,
+        "quotes": 106,
+        "bookmarks": 286
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-25T23:01:45.746Z",
+      "text": "Pas IA.\nElle vient de publier ça sur son compte Instagram.\n\nElle est très gênante…"
+    }
+  ]
+}

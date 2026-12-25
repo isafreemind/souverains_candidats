@@ -4,13 +4,13 @@
   "text": "Bien vu ! \n\nEt ça doit changer \n#FrexitVite",
   "url": "https://x.com/f_philippot/status/2120501568264880264",
   "publishedAt": "2026-11-11T12:59:05.000Z",
-  "observedAt": "2026-12-19T12:28:44.928Z",
+  "observedAt": "2026-12-25T23:02:08.406Z",
   "firstSeenAt": "2026-11-11T14:32:29.864Z",
   "isQuote": true,
   "metrics": {
-    "views": 13778,
-    "likes": 641,
-    "reposts": 194,
+    "views": 13786,
+    "likes": 642,
+    "reposts": 195,
     "replies": 9,
     "quotes": 4,
     "bookmarks": 11
@@ -484,6 +484,17 @@
         "views": 13778,
         "likes": 641,
         "reposts": 194,
+        "replies": 9,
+        "quotes": 4,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:02:08.406Z",
+      "metrics": {
+        "views": 13786,
+        "likes": 642,
+        "reposts": 195,
         "replies": 9,
         "quotes": 4,
         "bookmarks": 11

@@ -1,0 +1,37 @@
+{
+  "id": "2135002184534368663",
+  "handle": "f_philippot",
+  "text": "Oui ça s’appelle « la France dans l’UE »",
+  "url": "https://x.com/f_philippot/status/2135002184534368663",
+  "publishedAt": "2026-12-21T13:19:21.000Z",
+  "observedAt": "2026-12-25T23:01:45.746Z",
+  "firstSeenAt": "2026-12-25T23:01:45.746Z",
+  "isQuote": true,
+  "metrics": {
+    "views": 16560,
+    "likes": 1574,
+    "reposts": 639,
+    "replies": 38,
+    "quotes": 4,
+    "bookmarks": 23
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-25T23:01:45.746Z",
+      "metrics": {
+        "views": 16560,
+        "likes": 1574,
+        "reposts": 639,
+        "replies": 38,
+        "quotes": 4,
+        "bookmarks": 23
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-25T23:01:45.746Z",
+      "text": "Oui ça s’appelle « la France dans l’UE »"
+    }
+  ]
+}

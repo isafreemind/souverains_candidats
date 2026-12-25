@@ -4,16 +4,16 @@
   "text": "📊 𝗦𝗢𝗡𝗗𝗔𝗚𝗘 𝗘𝗡 𝗟𝗜𝗚𝗡𝗘\nQue pensez-vous de David Lisnard ?\nQuel qualificatif lui convient le mieux ?",
   "url": "https://x.com/f_asselineau/status/2131785654585455041",
   "publishedAt": "2026-12-12T16:18:01.000Z",
-  "observedAt": "2026-12-20T12:33:56.072Z",
+  "observedAt": "2026-12-25T23:01:17.239Z",
   "firstSeenAt": "2026-12-16T02:28:08.188Z",
   "isQuote": false,
   "metrics": {
-    "views": 30008,
+    "views": 30188,
     "likes": 467,
     "reposts": 209,
     "replies": 153,
     "quotes": 9,
-    "bookmarks": 17
+    "bookmarks": 16
   },
   "observations": [
     {
@@ -58,6 +58,17 @@
         "replies": 153,
         "quotes": 9,
         "bookmarks": 17
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:17.239Z",
+      "metrics": {
+        "views": 30188,
+        "likes": 467,
+        "reposts": 209,
+        "replies": 153,
+        "quotes": 9,
+        "bookmarks": 16
       }
     }
   ],

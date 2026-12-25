@@ -4,11 +4,11 @@
   "text": "Ça mijote quoi ? \nL’annonce de l’état d’alerte de sécurité nationale ? Pour commencer…",
   "url": "https://x.com/f_philippot/status/2115843755853094924",
   "publishedAt": "2026-10-29T16:30:36.000Z",
-  "observedAt": "2026-12-19T12:28:53.433Z",
+  "observedAt": "2026-12-25T23:02:18.652Z",
   "firstSeenAt": "2026-10-29T22:50:47.138Z",
   "isQuote": true,
   "metrics": {
-    "views": 26544,
+    "views": 26546,
     "likes": 405,
     "reposts": 160,
     "replies": 29,
@@ -724,6 +724,17 @@
       "observedAt": "2026-12-19T12:28:53.433Z",
       "metrics": {
         "views": 26544,
+        "likes": 405,
+        "reposts": 160,
+        "replies": 29,
+        "quotes": 1,
+        "bookmarks": 11
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:02:18.652Z",
+      "metrics": {
+        "views": 26546,
         "likes": 405,
         "reposts": 160,
         "replies": 29,

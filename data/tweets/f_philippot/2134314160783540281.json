@@ -4,16 +4,16 @@
   "text": "Tout ça avec notre argent depuis 20 ans, nos usines délocalisées à cause de l’UE, et avec une monnaie nationale le Zloty !\n\nÀ bas l’UE !",
   "url": "https://x.com/f_philippot/status/2134314160783540281",
   "publishedAt": "2026-12-19T15:45:24.000Z",
-  "observedAt": "2026-12-20T12:34:31.610Z",
+  "observedAt": "2026-12-25T23:01:45.746Z",
   "firstSeenAt": "2026-12-20T12:34:31.610Z",
   "isQuote": true,
   "metrics": {
-    "views": 9438,
-    "likes": 384,
-    "reposts": 139,
-    "replies": 20,
+    "views": 11149,
+    "likes": 468,
+    "reposts": 177,
+    "replies": 23,
     "quotes": 2,
-    "bookmarks": 12
+    "bookmarks": 14
   },
   "observations": [
     {
@@ -25,6 +25,17 @@
         "replies": 20,
         "quotes": 2,
         "bookmarks": 12
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:01:45.746Z",
+      "metrics": {
+        "views": 11149,
+        "likes": 468,
+        "reposts": 177,
+        "replies": 23,
+        "quotes": 2,
+        "bookmarks": 14
       }
     }
   ],

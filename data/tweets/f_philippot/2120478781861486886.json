@@ -4,13 +4,13 @@
   "text": "C’est désespérément vide !…",
   "url": "https://x.com/f_philippot/status/2120478781861486886",
   "publishedAt": "2026-11-11T11:28:32.000Z",
-  "observedAt": "2026-12-19T12:28:44.928Z",
+  "observedAt": "2026-12-25T23:02:08.406Z",
   "firstSeenAt": "2026-11-11T14:32:29.864Z",
   "isQuote": true,
   "metrics": {
-    "views": 15775,
+    "views": 15781,
     "likes": 845,
-    "reposts": 198,
+    "reposts": 199,
     "replies": 63,
     "quotes": 7,
     "bookmarks": 13
@@ -484,6 +484,17 @@
         "views": 15775,
         "likes": 845,
         "reposts": 198,
+        "replies": 63,
+        "quotes": 7,
+        "bookmarks": 13
+      }
+    },
+    {
+      "observedAt": "2026-12-25T23:02:08.406Z",
+      "metrics": {
+        "views": 15781,
+        "likes": 845,
+        "reposts": 199,
         "replies": 63,
         "quotes": 7,
         "bookmarks": 13

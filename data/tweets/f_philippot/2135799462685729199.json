@@ -1,0 +1,37 @@
+{
+  "id": "2135799462685729199",
+  "handle": "f_philippot",
+  "text": "Ça d’accord 😉\n\nEt surtout la sortie de l’euro et le nouveau FRANC !",
+  "url": "https://x.com/f_philippot/status/2135799462685729199",
+  "publishedAt": "2026-12-23T18:07:27.000Z",
+  "observedAt": "2026-12-25T23:01:43.454Z",
+  "firstSeenAt": "2026-12-25T23:01:43.454Z",
+  "isQuote": false,
+  "metrics": {
+    "views": 19697,
+    "likes": 1656,
+    "reposts": 419,
+    "replies": 55,
+    "quotes": 15,
+    "bookmarks": 18
+  },
+  "observations": [
+    {
+      "observedAt": "2026-12-25T23:01:43.454Z",
+      "metrics": {
+        "views": 19697,
+        "likes": 1656,
+        "reposts": 419,
+        "replies": 55,
+        "quotes": 15,
+        "bookmarks": 18
+      }
+    }
+  ],
+  "versions": [
+    {
+      "observedAt": "2026-12-25T23:01:43.454Z",
+      "text": "Ça d’accord 😉\n\nEt surtout la sortie de l’euro et le nouveau FRANC !"
+    }
+  ]
+}
