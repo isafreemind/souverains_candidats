@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:43:32.468Z",
+  "generatedAt": "2027-01-01T23:50:19.429Z",
   "posts": [
     {
       "id": "1979120963016151483",
@@ -135789,12 +135789,27 @@
       "handle": "dupontaignan",
       "observedAt": "2026-12-31T23:43:26.856Z",
       "followers": 470441
+    },
+    {
+      "handle": "f_asselineau",
+      "observedAt": "2027-01-01T23:49:59.486Z",
+      "followers": 387847
+    },
+    {
+      "handle": "f_philippot",
+      "observedAt": "2027-01-01T23:50:05.748Z",
+      "followers": 524250
+    },
+    {
+      "handle": "dupontaignan",
+      "observedAt": "2027-01-01T23:50:13.664Z",
+      "followers": 470453
     }
   ],
   "coverage": [
     {
       "handle": "f_asselineau",
-      "observedAt": "2026-12-31T23:42:28.817Z",
+      "observedAt": "2027-01-01T23:49:59.190Z",
       "pages": 0,
       "accepted": 0,
       "lookbackDays": 90,
@@ -135802,11 +135817,11 @@
       "invalid": 0,
       "reachedCutoff": false,
       "exhausted": false,
-      "error": "Profil : Error: FxTwitter HTTP 404 Publications : Error: FxTwitter HTTP 500"
+      "error": "Publications : Error: FxTwitter HTTP 500"
     },
     {
       "handle": "f_philippot",
-      "observedAt": "2026-12-31T23:42:28.817Z",
+      "observedAt": "2027-01-01T23:49:59.190Z",
       "pages": 0,
       "accepted": 0,
       "lookbackDays": 90,
@@ -135814,11 +135829,11 @@
       "invalid": 0,
       "reachedCutoff": false,
       "exhausted": false,
-      "error": "Profil : Error: FxTwitter HTTP 404 Publications : Error: FxTwitter HTTP 500"
+      "error": "Publications : Error: FxTwitter HTTP 500"
     },
     {
       "handle": "dupontaignan",
-      "observedAt": "2026-12-31T23:42:28.817Z",
+      "observedAt": "2027-01-01T23:49:59.190Z",
       "pages": 0,
       "accepted": 0,
       "lookbackDays": 90,
